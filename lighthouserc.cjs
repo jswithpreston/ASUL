@@ -14,7 +14,7 @@ module.exports = {
         'categories:accessibility': ['error', { minScore: 0.95 }],
         'largest-contentful-paint': ['error', { maxNumericValue: 2500 }],
         'cumulative-layout-shift': ['error', { maxNumericValue: 0.1 }],
-        'resource-summary:script:size': ['error', { maxNumericValue: 130000 }],
+        // JS budget (130 KB, brotli like Cloudflare) is enforced by `pnpm budget`.
         'resource-summary:font:size': ['error', { maxNumericValue: 70000 }],
         'resource-summary:total:size': ['error', { maxNumericValue: 700000 }],
       },

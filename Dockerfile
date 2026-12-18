@@ -1,5 +1,5 @@
 # Production image for the ASUL site (Next.js standalone output + Payload).
-FROM node:22.23.5-alpine AS base
+FROM node:24-alpine AS base
 
 FROM base AS deps
 RUN apk add --no-cache libc6-compat

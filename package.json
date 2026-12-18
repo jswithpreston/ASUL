@@ -18,7 +18,8 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts",
     "test:e2e": "cross-env NODE_OPTIONS=\"--no-deprecation --import=tsx/esm\" playwright test --config=playwright.config.ts",
     "media:check": "image-engine check --manifest src/media.json",
-    "lhci": "lhci autorun"
+    "lhci": "lhci autorun",
+    "budget": "node scripts/measure-budget.mjs"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.97.0",
@@ -53,5 +54,9 @@
     "typescript": "5.7.3",
     "vite-tsconfig-paths": "6.0.5",
     "vitest": "4.0.18"
+  },
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=24.22.3"
   }
 }
