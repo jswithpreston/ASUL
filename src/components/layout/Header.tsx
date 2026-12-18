@@ -2,14 +2,15 @@ import Link from 'next/link'
 import { Picture } from 'image-engine/react'
 import { LEVELS } from '@/lib/levels'
 import { media } from '@/lib/media'
-import { campuses, faculties, site } from '@/lib/site'
+import { getCampuses, getFaculties, getSite } from '@/lib/content'
 import { Logo } from './Logo'
 import { NavMenu } from './NavMenu'
 import styles from './Header.module.css'
 
 const q = (key: string, value: string) => `/programmes?${key}=${encodeURIComponent(value)}`
 
-export function Header() {
+export async function Header() {
+  const [site, faculties, campuses] = await Promise.all([getSite(), getFaculties(), getCampuses()])
   const programmesPanel = (
     <>
       <div className={styles.col}>
@@ -32,7 +33,7 @@ export function Header() {
         <h4>By campus</h4>
         {campuses.map((c) => (
           <Link key={c.slug} href={q('campus', c.slug)}>
-            {c.name} <small>{c.place}</small>
+            {c.name} {c.place && <small>{c.place}</small>}
           </Link>
         ))}
       </div>
@@ -58,7 +59,7 @@ export function Header() {
           </span>
           <span>
             <b>Faculty of {f.name}</b>
-            <span>{f.blurb}</span>
+            <span>{f.summary}</span>
           </span>
         </Link>
       ))}

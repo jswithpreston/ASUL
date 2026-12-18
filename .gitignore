@@ -15,3 +15,5 @@ public/media
 .env
 tsconfig.tsbuildinfo
 next-env.d.ts
+content-report.md
+uploads/

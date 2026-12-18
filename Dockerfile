@@ -13,6 +13,11 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 ENV NEXT_TELEMETRY_DISABLED=1
+# The build renders static pages from Payload, so it needs a reachable database (and PAYLOAD_SECRET).
+# Build with: docker build --network host --build-arg DATABASE_URL=... --build-arg PAYLOAD_SECRET=... (see deploy/README.md)
+ARG DATABASE_URL
+ARG PAYLOAD_SECRET
+ARG ASUL_ENV=preview
 RUN corepack enable pnpm && pnpm run build
 
 FROM base AS runner

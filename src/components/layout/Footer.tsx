@@ -1,9 +1,11 @@
 import Link from 'next/link'
-import { campuses, site, telHref } from '@/lib/site'
+import { getCampuses, getSite } from '@/lib/content'
+import { telHref } from '@/lib/site'
 import { Logo } from './Logo'
 import styles from './Footer.module.css'
 
-export function Footer() {
+export async function Footer() {
+  const [site, campuses] = await Promise.all([getSite(), getCampuses()])
   return (
     <footer className={styles.footer}>
       <div className="w" style={{ display: 'grid', gap: 32 }}>

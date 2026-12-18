@@ -2,9 +2,8 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { ProgrammeFinder } from '@/components/programmes/ProgrammeFinder'
 import { ProgrammeFinderView } from '@/components/programmes/ProgrammeFinderView'
-import { sampleProgrammes } from '@/data/sample-programmes'
+import { getCampuses, getFaculties, getProgrammeIndex } from '@/lib/content'
 import { filterProgrammes } from '@/lib/programmes'
-import { campuses, faculties } from '@/lib/site'
 
 export const metadata: Metadata = { title: 'Programmes' }
 
@@ -12,7 +11,8 @@ export const metadata: Metadata = { title: 'Programmes' }
  * Static page. Filters live in the URL query and are applied on the client over a small
  * prebuilt index (passed as props), so no visit touches the database.
  */
-export default function ProgrammesPage() {
+export default async function ProgrammesPage() {
+  const [index, faculties, campuses] = await Promise.all([getProgrammeIndex(), getFaculties(), getCampuses()])
   const facultyOptions = faculties.map((f) => ({ slug: f.slug, name: f.name }))
   const campusOptions = campuses.map((c) => ({ slug: c.slug, name: c.name }))
   return (
@@ -28,13 +28,13 @@ export default function ProgrammesPage() {
           fallback={
             <ProgrammeFinderView
               filters={{ level: '', faculty: '', campus: '', q: '' }}
-              results={filterProgrammes(sampleProgrammes, {})}
+              results={filterProgrammes(index, {})}
               faculties={facultyOptions}
               campuses={campusOptions}
             />
           }
         >
-          <ProgrammeFinder index={sampleProgrammes} faculties={facultyOptions} campuses={campusOptions} />
+          <ProgrammeFinder index={index} faculties={facultyOptions} campuses={campusOptions} />
         </Suspense>
       </div>
     </section>

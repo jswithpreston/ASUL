@@ -1,11 +1,12 @@
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
 import { media } from '@/lib/media'
-import { site } from '@/lib/site'
+import { getSite } from '@/lib/content'
 import styles from './home.module.css'
 
 /** Milestone 1 shell: real hero photo and copy. The finder and sections arrive in milestone 3. */
-export default function HomePage() {
+export default async function HomePage() {
+  const site = await getSite()
   return (
     <section className={styles.hero}>
       <div className={`w ${styles.grid}`}>

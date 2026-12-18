@@ -18,6 +18,7 @@ const config = [
       'public/',
       'src/payload-types.ts',
       'src/app/(payload)/**',
+      'src/migrations/**',
     ],
   },
 ]

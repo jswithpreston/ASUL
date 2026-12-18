@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { site, telHref } from '@/lib/site'
+import { getSite } from '@/lib/content'
+import { telHref } from '@/lib/site'
 import styles from './TopBar.module.css'
 
 const PhoneIcon = () => (
@@ -14,7 +15,8 @@ const PinIcon = () => (
   </svg>
 )
 
-export function TopBar() {
+export async function TopBar() {
+  const site = await getSite()
   return (
     <div className={styles.bar}>
       <div className={`w ${styles.inner}`}>

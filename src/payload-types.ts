@@ -67,17 +67,41 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    users: User;
+    programmes: Programme;
+    faculties: Faculty;
+    departments: Department;
+    campuses: Campus;
+    pages: Page;
+    downloads: Download;
+    gallery: Gallery;
     media: Media;
+    enquiries: Enquiry;
+    news: News;
+    events: Event;
+    users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
   };
-  collectionsJoins: {};
+  collectionsJoins: {
+    faculties: {
+      departments: 'departments';
+    };
+  };
   collectionsSelect: {
-    users: UsersSelect<false> | UsersSelect<true>;
+    programmes: ProgrammesSelect<false> | ProgrammesSelect<true>;
+    faculties: FacultiesSelect<false> | FacultiesSelect<true>;
+    departments: DepartmentsSelect<false> | DepartmentsSelect<true>;
+    campuses: CampusesSelect<false> | CampusesSelect<true>;
+    pages: PagesSelect<false> | PagesSelect<true>;
+    downloads: DownloadsSelect<false> | DownloadsSelect<true>;
+    gallery: GallerySelect<false> | GallerySelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    enquiries: EnquiriesSelect<false> | EnquiriesSelect<true>;
+    news: NewsSelect<false> | NewsSelect<true>;
+    events: EventsSelect<false> | EventsSelect<true>;
+    users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -87,8 +111,12 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale: null;
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    siteSettings: SiteSetting;
+  };
+  globalsSelect: {
+    siteSettings: SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+  };
   locale: null;
   widgets: {
     collections: CollectionsWidget;
@@ -119,10 +147,564 @@ export interface UserAuthOperations {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "programmes".
+ */
+export interface Programme {
+  id: number;
+  name: string;
+  slug: string;
+  level: 'masters' | 'postgraduate' | 'degree' | 'diploma' | 'certificate';
+  faculty: number | Faculty;
+  departments?: (number | Department)[] | null;
+  campuses: (number | Campus)[];
+  duration: {
+    value: string;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  studyModes?: ('day' | 'evening' | 'weekend' | 'distance')[] | null;
+  intakes: {
+    /**
+     * e.g. "August and January"
+     */
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  fees: {
+    currency?: string | null;
+    items?:
+      | {
+          label: string;
+          amount: number;
+          period?: ('semester' | 'year' | 'total' | 'once') | null;
+          id?: string | null;
+        }[]
+      | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  entryRequirements: {
+    value?: {
+      root: {
+        type: string;
+        children: {
+          type: any;
+          version: number;
+          [k: string]: unknown;
+        }[];
+        direction: ('ltr' | 'rtl') | null;
+        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        indent: number;
+        version: number;
+      };
+      [k: string]: unknown;
+    } | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  overview?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  outcomes?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  brochure?: (number | null) | Download;
+  /**
+   * Leave empty to use the site-wide Apply URL
+   */
+  applyUrl?: string | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "faculties".
+ */
+export interface Faculty {
+  id: number;
+  name: string;
+  slug: string;
+  /**
+   * One line, shown in menus and cards
+   */
+  summary?: string | null;
+  /**
+   * Intro paragraph for the faculty page
+   */
+  lead?: string | null;
+  dean: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  image?: string | null;
+  departments?: {
+    docs?: (number | Department)[];
+    hasNextPage?: boolean;
+    totalDocs?: number;
+  };
+  order?: number | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "departments".
+ */
+export interface Department {
+  id: number;
+  name: string;
+  slug: string;
+  faculty: number | Faculty;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "campuses".
+ */
+export interface Campus {
+  id: number;
+  name: string;
+  slug: string;
+  confirmation: {
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  town?: string | null;
+  address?: string | null;
+  /**
+   * Google Maps link
+   */
+  mapLink?: string | null;
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  image?: string | null;
+  isMain?: boolean | null;
+  order?: number | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "downloads".
+ */
+export interface Download {
+  id: number;
+  title: string;
+  category?: ('Admissions' | 'Fees' | 'Policies' | 'Forms' | 'Other') | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages".
+ */
+export interface Page {
+  id: number;
+  title: string;
+  slug: string;
+  /**
+   * Contact, Downloads and Gallery add their own sections (form, file list, photo grid).
+   */
+  template?:
+    | (
+        | 'generic'
+        | 'about'
+        | 'governance'
+        | 'student-services'
+        | 'fees'
+        | 'contact'
+        | 'downloads'
+        | 'gallery'
+        | 'privacy'
+      )
+    | null;
+  intro?: string | null;
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  heroImage?: string | null;
+  layout?:
+    | (
+        | {
+            content: {
+              root: {
+                type: string;
+                children: {
+                  type: any;
+                  version: number;
+                  [k: string]: unknown;
+                }[];
+                direction: ('ltr' | 'rtl') | null;
+                format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                indent: number;
+                version: number;
+              };
+              [k: string]: unknown;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'richText';
+          }
+        | {
+            heading?: string | null;
+            items?:
+              | {
+                  title: string;
+                  text?: string | null;
+                  /**
+                   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+                   */
+                  image?: string | null;
+                  href?: string | null;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'cards';
+          }
+        | {
+            heading?: string | null;
+            items?:
+              | {
+                  name: string;
+                  role: string;
+                  /**
+                   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+                   */
+                  photo?: string | null;
+                  /**
+                   * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+                   */
+                  verified: {
+                    status: 'unverified' | 'verified';
+                    by?: string | null;
+                    date?: string | null;
+                  };
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'people';
+          }
+        | {
+            heading?: string | null;
+            downloads?: (number | Download)[] | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'downloadsList';
+          }
+        | {
+            heading?: string | null;
+            items?:
+              | {
+                  question: string;
+                  answer: string;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'faq';
+          }
+        | {
+            items?:
+              | {
+                  label: string;
+                  value: string;
+                  /**
+                   * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+                   */
+                  verified: {
+                    status: 'unverified' | 'verified';
+                    by?: string | null;
+                    date?: string | null;
+                  };
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'stats';
+          }
+        | {
+            heading: string;
+            text?: string | null;
+            buttonLabel: string;
+            href: string;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'cta';
+          }
+      )[]
+    | null;
+  metaDescription?: string | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gallery".
+ */
+export interface Gallery {
+  id: number;
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  image: string;
+  caption: string;
+  /**
+   * Leave empty to use the photo's own alt text
+   */
+  alt?: string | null;
+  order?: number | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: number;
+  alt: string;
+  credit?: string | null;
+  /**
+   * Where consent to publish people in this photo is recorded.
+   */
+  consent?: string | null;
+  /**
+   * ASUL has approved publishing this photo. Placeholders block production.
+   */
+  publicationApproved?: boolean | null;
+  /**
+   * Generated by the image engine.
+   */
+  engine?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "enquiries".
+ */
+export interface Enquiry {
+  id: number;
+  name: string;
+  phone?: string | null;
+  email: string;
+  subject: string;
+  message: string;
+  status?: ('new' | 'answered' | 'spam') | null;
+  emailSent?: boolean | null;
+  /**
+   * Salted hash, never the raw IP
+   */
+  ipHash?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "news".
+ */
+export interface News {
+  id: number;
+  title: string;
+  slug: string;
+  category?: ('News' | 'Announcement' | 'Campus life') | null;
+  publishedOn: string;
+  excerpt?: string | null;
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  image?: string | null;
+  body?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "events".
+ */
+export interface Event {
+  id: number;
+  title: string;
+  slug: string;
+  start: string;
+  end?: string | null;
+  location?: string | null;
+  /**
+   * Image-engine asset id, e.g. graduation-graduates-under-tents-6913
+   */
+  image?: string | null;
+  description?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Blocks a production build while ticked.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
 export interface User {
   id: number;
+  role: 'admin' | 'editor' | 'publisher';
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -142,25 +724,6 @@ export interface User {
     | null;
   password?: string | null;
   collection: 'users';
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media".
- */
-export interface Media {
-  id: number;
-  alt: string;
-  updatedAt: string;
-  createdAt: string;
-  url?: string | null;
-  thumbnailURL?: string | null;
-  filename?: string | null;
-  mimeType?: string | null;
-  filesize?: number | null;
-  width?: number | null;
-  height?: number | null;
-  focalX?: number | null;
-  focalY?: number | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -187,12 +750,52 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
-        relationTo: 'users';
-        value: number | User;
+        relationTo: 'programmes';
+        value: number | Programme;
+      } | null)
+    | ({
+        relationTo: 'faculties';
+        value: number | Faculty;
+      } | null)
+    | ({
+        relationTo: 'departments';
+        value: number | Department;
+      } | null)
+    | ({
+        relationTo: 'campuses';
+        value: number | Campus;
+      } | null)
+    | ({
+        relationTo: 'pages';
+        value: number | Page;
+      } | null)
+    | ({
+        relationTo: 'downloads';
+        value: number | Download;
+      } | null)
+    | ({
+        relationTo: 'gallery';
+        value: number | Gallery;
       } | null)
     | ({
         relationTo: 'media';
         value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'enquiries';
+        value: number | Enquiry;
+      } | null)
+    | ({
+        relationTo: 'news';
+        value: number | News;
+      } | null)
+    | ({
+        relationTo: 'events';
+        value: number | Event;
+      } | null)
+    | ({
+        relationTo: 'users';
+        value: number | User;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -238,9 +841,385 @@ export interface PayloadMigration {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "programmes_select".
+ */
+export interface ProgrammesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  level?: T;
+  faculty?: T;
+  departments?: T;
+  campuses?: T;
+  duration?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  studyModes?: T;
+  intakes?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  fees?:
+    | T
+    | {
+        currency?: T;
+        items?:
+          | T
+          | {
+              label?: T;
+              amount?: T;
+              period?: T;
+              id?: T;
+            };
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  entryRequirements?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  overview?: T;
+  outcomes?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  brochure?: T;
+  applyUrl?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "faculties_select".
+ */
+export interface FacultiesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  summary?: T;
+  lead?: T;
+  dean?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  image?: T;
+  departments?: T;
+  order?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "departments_select".
+ */
+export interface DepartmentsSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  faculty?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "campuses_select".
+ */
+export interface CampusesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  confirmation?:
+    | T
+    | {
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  town?: T;
+  address?: T;
+  mapLink?: T;
+  image?: T;
+  isMain?: T;
+  order?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages_select".
+ */
+export interface PagesSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  template?: T;
+  intro?: T;
+  heroImage?: T;
+  layout?:
+    | T
+    | {
+        richText?:
+          | T
+          | {
+              content?: T;
+              id?: T;
+              blockName?: T;
+            };
+        cards?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    title?: T;
+                    text?: T;
+                    image?: T;
+                    href?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        people?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    name?: T;
+                    role?: T;
+                    photo?: T;
+                    verified?:
+                      | T
+                      | {
+                          status?: T;
+                          by?: T;
+                          date?: T;
+                        };
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        downloadsList?:
+          | T
+          | {
+              heading?: T;
+              downloads?: T;
+              id?: T;
+              blockName?: T;
+            };
+        faq?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    question?: T;
+                    answer?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        stats?:
+          | T
+          | {
+              items?:
+                | T
+                | {
+                    label?: T;
+                    value?: T;
+                    verified?:
+                      | T
+                      | {
+                          status?: T;
+                          by?: T;
+                          date?: T;
+                        };
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        cta?:
+          | T
+          | {
+              heading?: T;
+              text?: T;
+              buttonLabel?: T;
+              href?: T;
+              id?: T;
+              blockName?: T;
+            };
+      };
+  metaDescription?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "downloads_select".
+ */
+export interface DownloadsSelect<T extends boolean = true> {
+  title?: T;
+  category?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gallery_select".
+ */
+export interface GallerySelect<T extends boolean = true> {
+  image?: T;
+  caption?: T;
+  alt?: T;
+  order?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media_select".
+ */
+export interface MediaSelect<T extends boolean = true> {
+  alt?: T;
+  credit?: T;
+  consent?: T;
+  publicationApproved?: T;
+  engine?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?: T | {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "enquiries_select".
+ */
+export interface EnquiriesSelect<T extends boolean = true> {
+  name?: T;
+  phone?: T;
+  email?: T;
+  subject?: T;
+  message?: T;
+  status?: T;
+  emailSent?: T;
+  ipHash?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "news_select".
+ */
+export interface NewsSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  category?: T;
+  publishedOn?: T;
+  excerpt?: T;
+  image?: T;
+  body?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "events_select".
+ */
+export interface EventsSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  start?: T;
+  end?: T;
+  location?: T;
+  image?: T;
+  description?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users_select".
  */
 export interface UsersSelect<T extends boolean = true> {
+  role?: T;
   updatedAt?: T;
   createdAt?: T;
   email?: T;
@@ -258,24 +1237,6 @@ export interface UsersSelect<T extends boolean = true> {
         createdAt?: T;
         expiresAt?: T;
       };
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media_select".
- */
-export interface MediaSelect<T extends boolean = true> {
-  alt?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  url?: T;
-  thumbnailURL?: T;
-  filename?: T;
-  mimeType?: T;
-  filesize?: T;
-  width?: T;
-  height?: T;
-  focalX?: T;
-  focalY?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -316,6 +1277,198 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "siteSettings".
+ */
+export interface SiteSetting {
+  id: number;
+  name: string;
+  motto: string;
+  address: string;
+  poBox?: string | null;
+  phoneMain: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  phoneAdmissions: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  whatsappNumber: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  whatsappText?: string | null;
+  admissionsEmail: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  applyUrl: {
+    value?: string | null;
+    /**
+     * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+     */
+    verified: {
+      status: 'unverified' | 'verified';
+      by?: string | null;
+      date?: string | null;
+    };
+  };
+  social?:
+    | {
+        label: string;
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
+  statistics?:
+    | {
+        label: string;
+        stat: {
+          value?: string | null;
+          /**
+           * Who at ASUL confirmed this value. Live production pages cannot use unverified values.
+           */
+          verified: {
+            status: 'unverified' | 'verified';
+            by?: string | null;
+            date?: string | null;
+          };
+        };
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "siteSettings_select".
+ */
+export interface SiteSettingsSelect<T extends boolean = true> {
+  name?: T;
+  motto?: T;
+  address?: T;
+  poBox?: T;
+  phoneMain?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  phoneAdmissions?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  whatsappNumber?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  whatsappText?: T;
+  admissionsEmail?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  applyUrl?:
+    | T
+    | {
+        value?: T;
+        verified?:
+          | T
+          | {
+              status?: T;
+              by?: T;
+              date?: T;
+            };
+      };
+  social?:
+    | T
+    | {
+        label?: T;
+        url?: T;
+        id?: T;
+      };
+  statistics?:
+    | T
+    | {
+        label?: T;
+        stat?:
+          | T
+          | {
+              value?: T;
+              verified?:
+                | T
+                | {
+                    status?: T;
+                    by?: T;
+                    date?: T;
+                  };
+            };
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { sampleProgrammes } from '@/data/sample-programmes'
+import { sampleProgrammes } from '../fixtures/programmes'
 import { filterProgrammes } from '@/lib/programmes'
 
 describe('filterProgrammes', () => {
