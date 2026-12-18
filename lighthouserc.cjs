@@ -6,7 +6,6 @@ module.exports = {
       startServerReadyPattern: 'Ready',
       url: ['http://localhost:3000/', 'http://localhost:3000/programmes'],
       numberOfRuns: 3,
-      settings: { preset: 'perf' },
     },
     assert: {
       assertions: {
