@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env.local
+*.Zone.Identifier
+*:Zone.Identifier
+reference/
+*.zip
+pgdata
+media-originals
+coverage
+playwright-report
+.lighthouseci
+public/media
+.env
+tsconfig.tsbuildinfo
+next-env.d.ts

@@ -1,0 +1,9 @@
+.bar{background:var(--green);color:#E2EFE6;font-size:13px}
+.bar a{color:#E2EFE6;text-decoration:none}
+.bar a:hover{color:#fff;text-decoration:underline}
+.inner{display:flex;justify-content:space-between;gap:12px;padding-block:7px;flex-wrap:wrap}
+.motto{color:var(--orange-light);font-weight:600}
+.links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.links a,.links>span{display:inline-flex;align-items:center;gap:5px}
+.icon{width:14px;height:14px;flex:none;color:var(--orange-light)}
+@media(max-width:1020px){.desktop{display:none!important}}
