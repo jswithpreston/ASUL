@@ -1,5 +1,6 @@
 import { unstable_cache } from 'next/cache'
 import mock from '@/mock/data.json'
+import { MOCK } from './mock-mode'
 import config from '@payload-config'
 import { getPayload } from 'payload'
 import { compareProgrammes, type LevelSlug } from './levels'
@@ -16,7 +17,7 @@ import { siteDefaults, type Fact, type Site } from './site'
  * (UI-only previews, e.g. Vercel). `pnpm mock:dump` regenerates it from the seeded dev database.
  * NO_NEXT_CACHE=1 is only for that dump script, which runs outside Next.
  */
-export const MOCK = process.env.USE_MOCK_DATA === 'true'
+export { MOCK }
 type Loader<A extends unknown[], R> = (...args: A) => Promise<R>
 function cached<A extends unknown[], R>(fn: Loader<A, R>, keys: string[], opts: { tags: string[] }): Loader<A, R> {
   if (MOCK) {

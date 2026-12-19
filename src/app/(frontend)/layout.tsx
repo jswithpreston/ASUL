@@ -7,7 +7,7 @@ import { TopBar } from '@/components/layout/TopBar'
 import { WhatsAppButton } from '@/components/layout/WhatsAppButton'
 import { getSite } from '@/lib/content'
 import { fullImageUrl } from '@/lib/media'
-import { INDEXABLE } from '@/lib/seo'
+import { INDEXABLE, SITE_URL } from '@/lib/seo'
 import { siteDefaults, whatsappHref } from '@/lib/site'
 import { colors, tokensCss } from '@/lib/tokens'
 import '@/styles/global.css'
@@ -20,7 +20,7 @@ const figtree = Figtree({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  metadataBase: new URL(SITE_URL),
   title: { default: `${siteDefaults.name} | Lira, Uganda`, template: `%s | ${siteDefaults.shortName}` },
   description: `${siteDefaults.name}: a faith-founded university at ${siteDefaults.address}. Find your programme and apply.`,
   robots: INDEXABLE ? undefined : { index: false, follow: false },
