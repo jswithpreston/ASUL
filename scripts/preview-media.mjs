@@ -37,7 +37,9 @@ if (mode === 'pack') {
   const r = copyAll(SRC, PREVIEW, (f) => used.some((id) => f.startsWith(`${id}-`)))
   console.log(`packed ${r.n} files (${r.mb} MB) into ${PREVIEW}/`)
 } else if (mode === 'unpack') {
-  if (process.env.USE_MOCK_DATA !== 'true') process.exit(0)
+  // Same rule as src/lib/mock-mode.ts
+  const mock = process.env.USE_MOCK_DATA === 'true' || (process.env.VERCEL && !process.env.DATABASE_URL && process.env.ASUL_ENV !== 'production')
+  if (!mock) process.exit(0)
   if (!existsSync(PREVIEW)) {
     console.log('preview-media: nothing to unpack')
     process.exit(0)

@@ -1,6 +1,7 @@
 import type { Site } from '@/lib/site'
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000').replace(/\/$/, '')
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? (vercelHost ? `https://${vercelHost}` : 'http://localhost:3000')).replace(/\/$/, '')
 /** Only a production deployment may be indexed; staging and previews stay out of search engines. */
 export const INDEXABLE = process.env.ASUL_ENV === 'production'
 
