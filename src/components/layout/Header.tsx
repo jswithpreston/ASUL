@@ -76,11 +76,12 @@ export async function Header() {
   return (
     <header className={styles.header}>
       <div className={`w ${styles.inner}`}>
-        <Link className={styles.brand} href="/" aria-label={`${site.name}, home`}>
+        <Link className={styles.brand} href="/">
           <Logo size={54} />
           <span>
             <span className={styles.brandName}>All Saints University</span>
             <span className={styles.brandSub}>LANGO</span>
+            <span className="sr-only"> home</span>
           </span>
         </Link>
         <NavMenu

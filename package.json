@@ -21,6 +21,7 @@
     "lhci": "lhci autorun",
     "budget": "node scripts/measure-budget.mjs",
     "seed": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/seed.ts",
+    "mock:dump": "cross-env NO_NEXT_CACHE=1 NODE_OPTIONS=--no-deprecation payload run scripts/dump-mock.ts",
     "guard": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/guard.ts",
     "content-report": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/content-report.ts",
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate"
@@ -38,7 +39,8 @@
     "payload": "3.97.0",
     "react": "19.2.9",
     "react-dom": "19.2.9",
-    "sharp": "0.35.4"
+    "sharp": "0.35.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.0",

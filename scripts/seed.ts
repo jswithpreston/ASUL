@@ -101,7 +101,7 @@ const pages: Array<[string, string, string]> = [
   ['Contact', 'contact', 'Talk to admissions.'],
   ['Downloads', 'downloads', 'Forms and brochures.'],
   ['Gallery', 'gallery', 'Photos from campus and ceremonies.'],
-  ['Admissions', 'generic', 'How to apply in four steps.'],
+  ['Admissions', 'admissions', 'How to apply in four steps.'],
   ['Privacy', 'privacy', 'How we handle your personal data.'],
 ]
 for (const [title, template, intro] of pages) {
@@ -109,7 +109,43 @@ for (const [title, template, intro] of pages) {
     title,
     template: template === 'generic' ? 'generic' : template,
     intro,
-    layout: [{ blockType: 'richText', content: lexical([`Sample text for ${title}. Replace with approved content from ASUL.`]) }],
+    layout:
+      template === 'privacy'
+        ? [
+            {
+              blockType: 'richText',
+              content: lexical([
+                'Sample draft for ASUL legal review. All Saints University Lango collects personal data only to answer enquiries and run admissions, in line with the Uganda Data Protection and Privacy Act 2019.',
+                'What the contact form collects: your name, email address, optional phone number, subject and message. We use it only to reply to you. We also store a one-way hash of your IP address, never the address itself, to limit spam.',
+                'What analytics collects: privacy-friendly, cookie-free visit statistics (page views and country), with no personal profile and no advertising. Analytics is to be confirmed before launch.',
+                'Who sees it: authorised admissions staff. We do not sell or share your data. WhatsApp chats are handled by WhatsApp under its own policy.',
+                'Your rights: you may ask to see, correct or delete your data by contacting admissions. Contact details and the data controller name are to be confirmed by ASUL.',
+              ]),
+            },
+          ]
+        : template === 'admissions'
+        ? [
+            {
+              blockType: 'cards',
+              heading: 'Apply in four steps',
+              items: [
+                { title: 'Choose a programme', text: 'Sample: browse programmes and check the entry requirements.', href: '/programmes' },
+                { title: 'Apply online', text: 'Sample: complete the official application form.' },
+                { title: 'Submit documents', text: 'Sample: send certified copies of your academic documents.' },
+                { title: 'Confirm and enrol', text: 'Sample: accept your offer and complete registration.' },
+              ],
+            },
+            { blockType: 'richText', content: lexical(['Sample: entry routes, required documents, important dates and fees will be supplied and approved by ASUL.']) },
+            {
+              blockType: 'faq',
+              heading: 'Questions about applying',
+              items: [
+                { question: 'When is the next intake?', answer: 'Sample answer. Dates to be confirmed by ASUL.' },
+                { question: 'How much are the fees?', answer: 'Sample answer. Fees to be confirmed by ASUL.' },
+              ],
+            },
+          ]
+        : [{ blockType: 'richText', content: lexical([`Sample text for ${title}. Replace with approved content from ASUL.`]) }],
     isSample: true,
   })
 }

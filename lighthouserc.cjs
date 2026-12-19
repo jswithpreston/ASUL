@@ -4,8 +4,17 @@ module.exports = {
     collect: {
       startServerCommand: 'pnpm start',
       startServerReadyPattern: 'Ready',
-      url: ['http://localhost:3000/', 'http://localhost:3000/programmes'],
-      numberOfRuns: 3,
+      url: [
+        'http://localhost:3000/',
+        'http://localhost:3000/programmes',
+        'http://localhost:3000/programmes/master-of-education',
+        'http://localhost:3000/faculties/education',
+        'http://localhost:3000/admissions',
+        'http://localhost:3000/contact',
+        'http://localhost:3000/fees',
+        'http://localhost:3000/gallery',
+      ],
+      numberOfRuns: 2,
     },
     assert: {
       assertions: {

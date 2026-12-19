@@ -35,7 +35,6 @@ export function WhatsAppButton({ href }: { href: string }) {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with admissions on WhatsApp"
         onClick={close}
       >
         <span className={styles.ico}>

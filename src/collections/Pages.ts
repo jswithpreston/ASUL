@@ -19,7 +19,7 @@ export const Pages: CollectionConfig = {
       name: 'template',
       type: 'select',
       defaultValue: 'generic',
-      options: ['generic', 'about', 'governance', 'student-services', 'fees', 'contact', 'downloads', 'gallery', 'privacy'],
+      options: ['generic', 'admissions', 'about', 'governance', 'student-services', 'fees', 'contact', 'downloads', 'gallery', 'privacy'],
       admin: { description: 'Contact, Downloads and Gallery add their own sections (form, file list, photo grid).' },
     },
     { name: 'intro', type: 'textarea' },

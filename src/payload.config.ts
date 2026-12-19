@@ -30,7 +30,8 @@ export default buildConfig({
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
   graphQL: { disable: true },
   db: postgresAdapter({
-    pool: { connectionString: process.env.DATABASE_URL || '' },
+    // Serverless hosts (Vercel) open many short-lived instances: keep each pool tiny.
+    pool: { connectionString: process.env.DATABASE_URL || '', max: process.env.VERCEL ? 3 : 10 },
     push: false, // schema changes only via migrations (pnpm payload migrate:create)
     migrationDir: path.resolve(dirname, 'migrations'),
   }),

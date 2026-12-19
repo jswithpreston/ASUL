@@ -10,6 +10,14 @@ import { getPayload } from 'payload'
 import manifest from '../src/media.json'
 import { scanDoc, type Issue } from '../src/lib/guard'
 
+if (process.env.USE_MOCK_DATA === 'true' && process.env.ASUL_ENV === 'production') {
+  console.error('guard: USE_MOCK_DATA=true is not allowed with ASUL_ENV=production (sample snapshot would go live).')
+  process.exit(1)
+}
+if (process.env.USE_MOCK_DATA === 'true') {
+  console.log('guard: USE_MOCK_DATA=true (UI-only preview, no database), nothing to scan.')
+  process.exit(0)
+}
 const live = process.env.ASUL_ENV === 'production'
 const payload = await getPayload({ config })
 const issues: Issue[] = []
