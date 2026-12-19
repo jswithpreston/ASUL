@@ -9,13 +9,13 @@ Environment variables (no DATABASE_URL needed):
 - `ASUL_ENV=staging`    keeps the site `noindex` with `Disallow: /`
 - `PAYLOAD_SECRET`      any long random string (Payload config requires it)
 - `NEXT_PUBLIC_SITE_URL` the vercel.app URL
-- `MEDIA_ORIGIN`        where `public/media/*` is uploaded (see below)
 Keep Deployment Protection (Vercel Authentication) ON so only invited people can open it.
 
-## Photos (242 MB, gitignored, never in git)
-Upload `public/media` once to a public bucket or Vercel Blob so files sit at `<MEDIA_ORIGIN>/media/<file>`,
-then set `MEDIA_ORIGIN`; `next.config.ts` proxies `/media/*` there. Without it, pages render but photos 404.
-Photos stay `placeholder` until ASUL approves publication.
+## Photos (committed preview subset, no bucket needed)
+`preview-media/` holds every web variant of the 9 photos the sample site uses (28 MB, placeholder photos, never originals).
+With `USE_MOCK_DATA=true`, `pnpm build` copies it into `public/media` before building, so Vercel serves the photos itself.
+`MEDIA_ORIGIN` is not needed (leave it empty). If you change which photos the pages use, run
+`pnpm media:preview` and commit the new files. The full 242 MB set stays gitignored.
 
 ## Refreshing the snapshot
 After `pnpm seed` (or content edits) on the dev DB: `pnpm mock:dump`, commit `src/mock/data.json`.

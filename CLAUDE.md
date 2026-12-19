@@ -20,7 +20,7 @@ proposal (UGX 2,000,000): anything outside Phase 1 is a change request, flag it 
 - `src/components/layout` TopBar, Header (+ client `NavMenu`), Footer, WhatsAppButton, Logo
 - `src/lib/tokens.ts` the ONE place for colours/layout tokens (CSS vars injected from it)
 - `src/lib/levels.ts` official level order · `src/lib/content.ts` cached reads from Payload (`getSite`, `getFaculties`, `getCampuses`, `getProgrammeIndex`); `src/lib/site.ts` types/defaults
-- `src/media.json` image-engine manifest · `public/media` generated variants (gitignored, 242 MB)
+- `src/media.json` image-engine manifest · `public/media` generated variants (gitignored, 242 MB); `preview-media/` is the committed 28 MB subset (9 placeholder photos) copied in by `pnpm build` when `USE_MOCK_DATA=true`
 - `vendor/image-engine-0.1.0.tgz` Preston's shared image package
 - `reference/` the reference pack (gitignored): demo site wins over design canvas
 
