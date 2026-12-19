@@ -1,26 +1,26 @@
-# Staging on Vercel (before the KVM 2)
+# Staging on Vercel (UI-only preview, no database)
 
-Staging is a Vercel project fed by a hosted Postgres. The KVM 2 plan in `docker-compose.yml` stays for later.
-Nothing here changes DNS. Use the `*.vercel.app` URL until Preston decides otherwise.
+Vercel shows the UI from a committed SAMPLE snapshot (`src/mock/data.json`), so it needs no Postgres.
+The KVM 2 plan in `docker-compose.yml` stays for later. Nothing here changes DNS; use the `*.vercel.app` URL.
 
-## One-time setup (needs Preston's Vercel account)
-1. Create the Vercel project from the GitHub repo (branch `feat/m3-templates` until M3/M4 reach `main`).
-2. Add a Postgres from the Vercel Marketplace (e.g. Neon). Copy its pooled connection string to `DATABASE_URL`.
-   This must be a NEW staging database. Never point staging at production data.
-3. Environment variables (Preview and Production scopes of the staging project):
-   `DATABASE_URL`, `PAYLOAD_SECRET` (long random), `NEXT_PUBLIC_SITE_URL` (the vercel.app URL), `ASUL_ENV=staging`,
-   `MEDIA_ORIGIN` (see below). Leave the three email variables empty.
-4. Keep Deployment Protection (Vercel Authentication) ON so only people Preston invites can open the preview.
-5. Run the schema and sample content ONCE against the staging DB, from a laptop:
-   `DATABASE_URL=<staging url> pnpm migrate && DATABASE_URL=<staging url> pnpm seed`
-   Pages are built from Payload, so this must happen before the first Vercel build.
+## Vercel project settings
+Environment variables (no DATABASE_URL needed):
+- `USE_MOCK_DATA=true`  serves the snapshot; the build skips `pnpm guard`; the contact form saves/sends nothing
+- `ASUL_ENV=staging`    keeps the site `noindex` with `Disallow: /`
+- `PAYLOAD_SECRET`      any long random string (Payload config requires it)
+- `NEXT_PUBLIC_SITE_URL` the vercel.app URL
+- `MEDIA_ORIGIN`        where `public/media/*` is uploaded (see below)
+Keep Deployment Protection (Vercel Authentication) ON so only invited people can open it.
 
-## Media (242 MB, gitignored, never in git)
-`public/media` is too big for a deploy. Upload it once to a public bucket or Vercel Blob so the files end up at
-`<MEDIA_ORIGIN>/media/<file>`, then set `MEDIA_ORIGIN`. `next.config.ts` proxies `/media/*` there.
-Photos stay `placeholder` until ASUL approves publication, so the staging site is private by protection, not by obscurity.
+## Photos (242 MB, gitignored, never in git)
+Upload `public/media` once to a public bucket or Vercel Blob so files sit at `<MEDIA_ORIGIN>/media/<file>`,
+then set `MEDIA_ORIGIN`; `next.config.ts` proxies `/media/*` there. Without it, pages render but photos 404.
+Photos stay `placeholder` until ASUL approves publication.
 
-## Known differences from the KVM 2
-- Contact form rate limit is per serverless instance, so it is weaker. Cloudflare rules or Vercel Firewall should add a real limit before launch.
-- No persistent disk: Phase 2 uploads (Payload `media`) need object storage before `FEATURE_PHASE2` is turned on.
-- No email until Preston approves the provider and inbox (enquiries are only saved; check the admin list).
+## Refreshing the snapshot
+After `pnpm seed` (or content edits) on the dev DB: `pnpm mock:dump`, commit `src/mock/data.json`.
+It must only ever contain sample content.
+
+## Differences from the real site
+- Admin (`/admin`) and `/api` do not work without a database; the contact form does not save or email.
+- Real launch needs Postgres (KVM 2 or a managed DB), `USE_MOCK_DATA` unset and `ASUL_ENV=production`.

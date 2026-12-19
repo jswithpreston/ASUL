@@ -1,6 +1,7 @@
 import config from '@payload-config'
 import { NextResponse, type NextRequest } from 'next/server'
 import { getPayload } from 'payload'
+import { MOCK } from '@/lib/content'
 import { enquirySchema, hashIp, rateLimited, sendEnquiryEmails } from '@/lib/enquiry'
 
 export const dynamic = 'force-dynamic'
@@ -20,6 +21,8 @@ export async function POST(req: NextRequest) {
   const parsed = enquirySchema.safeParse(Object.fromEntries(form))
   if (!parsed.success) return to(req, '/contact/problem?why=invalid')
 
+  // UI-only preview: no database, so nothing is saved or sent.
+  if (MOCK) return to(req, '/contact/thanks')
   const payload = await getPayload({ config })
   const doc = await payload.create({ collection: 'enquiries', data: { ...parsed.data, ipHash } })
   try {

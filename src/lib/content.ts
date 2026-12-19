@@ -1,4 +1,5 @@
 import { unstable_cache } from 'next/cache'
+import mock from '@/mock/data.json'
 import config from '@payload-config'
 import { getPayload } from 'payload'
 import { compareProgrammes, type LevelSlug } from './levels'
@@ -9,13 +10,31 @@ import { siteDefaults, type Fact, type Site } from './site'
  * Read side of the CMS. Everything is cached by tag and revalidated by the Payload hooks
  * (src/hooks/revalidate.ts), so visitors almost never reach the database.
  */
+
+/**
+ * USE_MOCK_DATA=true serves the committed sample snapshot in src/mock/data.json instead of Payload/Postgres
+ * (UI-only previews, e.g. Vercel). `pnpm mock:dump` regenerates it from the seeded dev database.
+ * NO_NEXT_CACHE=1 is only for that dump script, which runs outside Next.
+ */
+export const MOCK = process.env.USE_MOCK_DATA === 'true'
+type Loader<A extends unknown[], R> = (...args: A) => Promise<R>
+function cached<A extends unknown[], R>(fn: Loader<A, R>, keys: string[], opts: { tags: string[] }): Loader<A, R> {
+  if (MOCK) {
+    const data = (mock as Record<string, unknown>)[keys[0]]
+    const keyed = keys[0] === 'page' || keys[0] === 'programme' || keys[0] === 'faculty-page'
+    return (async (...args: A) => (keyed ? ((data as Record<string, unknown>)[String(args[0])] ?? null) : data)) as Loader<A, R>
+  }
+  if (process.env.NO_NEXT_CACHE) return fn
+  return unstable_cache(fn, keys, opts)
+}
+
 const payload = () => getPayload({ config })
 
 type FactGroup<T> = { value?: T | null; verified?: { status?: string | null } | null } | null | undefined
 const toFact = <T,>(g: FactGroup<T>, fallback: Fact<T>): Fact<T> =>
   g && g.value ? { value: g.value, verified: g.verified?.status === 'verified' } : { ...fallback, verified: false }
 
-export const getSite = unstable_cache(
+export const getSite = cached(
   async (): Promise<Site> => {
     const s = await (await payload()).findGlobal({ slug: 'siteSettings' })
     return {
@@ -40,7 +59,7 @@ export const getSite = unstable_cache(
 export type FacultyCard = { slug: string; name: string; summary: string; image: string; isSample: boolean }
 export type CampusCard = { slug: string; name: string; place: string; isMain: boolean; confirmed: boolean }
 
-export const getFaculties = unstable_cache(
+export const getFaculties = cached(
   async (): Promise<FacultyCard[]> => {
     const { docs } = await (await payload()).find({ collection: 'faculties', where: { _status: { equals: 'published' } }, sort: 'order', limit: 20, depth: 0, pagination: false })
     return docs.map((f) => ({ slug: f.slug, name: f.name, summary: f.summary ?? '', image: f.image ?? '', isSample: Boolean(f.isSample) }))
@@ -49,7 +68,7 @@ export const getFaculties = unstable_cache(
   { tags: ['faculties'] },
 )
 
-export const getCampuses = unstable_cache(
+export const getCampuses = cached(
   async (): Promise<CampusCard[]> => {
     const { docs } = await (await payload()).find({ collection: 'campuses', where: { _status: { equals: 'published' } }, sort: 'order', limit: 10, depth: 0, pagination: false })
     return docs.map((c) => ({
@@ -65,7 +84,7 @@ export const getCampuses = unstable_cache(
 )
 
 /** The small prebuilt index the /programmes page filters on the client (kept well under 10 KB). */
-export const getProgrammeIndex = unstable_cache(
+export const getProgrammeIndex = cached(
   async (): Promise<ProgrammeIndexEntry[]> => {
     const p = await payload()
     const [{ docs }, faculties, campuses] = await Promise.all([
@@ -95,7 +114,7 @@ import type { Campus, Download, Faculty, Gallery, Page, Programme } from '@/payl
 
 const published = { _status: { equals: 'published' } } as const
 
-export const getPage = unstable_cache(
+export const getPage = cached(
   async (slug: string): Promise<Page | null> => {
     const { docs } = await (await payload()).find({ collection: 'pages', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 2 })
     return docs[0] ?? null
@@ -104,7 +123,7 @@ export const getPage = unstable_cache(
   { tags: ['pages', 'downloads'] },
 )
 
-export const getPageSlugs = unstable_cache(
+export const getPageSlugs = cached(
   async (): Promise<string[]> => {
     const { docs } = await (await payload()).find({ collection: 'pages', where: published, limit: 100, depth: 0, pagination: false, select: { slug: true } })
     return docs.map((d) => d.slug)
@@ -119,7 +138,7 @@ export type ProgrammeFull = Omit<Programme, 'faculty' | 'campuses' | 'brochure'>
   brochure?: Download | null
 }
 
-export const getProgramme = unstable_cache(
+export const getProgramme = cached(
   async (slug: string): Promise<ProgrammeFull | null> => {
     const { docs } = await (await payload()).find({ collection: 'programmes', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 1 })
     return (docs[0] as unknown as ProgrammeFull) ?? null
@@ -128,7 +147,7 @@ export const getProgramme = unstable_cache(
   { tags: ['programmes', 'faculties', 'campuses', 'downloads'] },
 )
 
-export const getFacultyPage = unstable_cache(
+export const getFacultyPage = cached(
   async (slug: string) => {
     const p = await payload()
     const { docs } = await p.find({ collection: 'faculties', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 1 })
@@ -144,7 +163,7 @@ export const getFacultyPage = unstable_cache(
   { tags: ['faculties', 'programmes', 'campuses'] },
 )
 
-export const getGallery = unstable_cache(
+export const getGallery = cached(
   async (): Promise<Gallery[]> => {
     const { docs } = await (await payload()).find({ collection: 'gallery', sort: 'order', limit: 20, depth: 0, pagination: false })
     return docs
@@ -153,7 +172,7 @@ export const getGallery = unstable_cache(
   { tags: ['gallery'] },
 )
 
-export const getDownloads = unstable_cache(
+export const getDownloads = cached(
   async (): Promise<Download[]> => {
     const { docs } = await (await payload()).find({ collection: 'downloads', sort: 'title', limit: 100, depth: 0, pagination: false })
     return docs

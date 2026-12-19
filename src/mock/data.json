@@ -1,0 +1,3959 @@
+{
+ "site": {
+  "name": "All Saints University Lango",
+  "shortName": "ASUL",
+  "motto": "Enlightenment with Godliness",
+  "address": "Canon Lawrence Campus, Boroboro, Lira City",
+  "poBox": "P.O. Box 32, Lira",
+  "country": "Uganda",
+  "phoneMain": {
+   "value": "+256 782 003 301",
+   "verified": false
+  },
+  "phoneAdmissions": {
+   "value": "+256 779 399 341",
+   "verified": false
+  },
+  "whatsappNumber": {
+   "value": "256782003301",
+   "verified": false
+  },
+  "whatsappText": "Hello ASUL admissions, I would like to ask about applying.",
+  "admissionsEmail": {
+   "value": "",
+   "verified": false
+  },
+  "applyUrl": {
+   "value": "/admissions",
+   "verified": false
+  }
+ },
+ "faculties": [
+  {
+   "slug": "education",
+   "name": "Education",
+   "summary": "Teachers and education leaders",
+   "image": "events-classroom-session-8760",
+   "isSample": true
+  },
+  {
+   "slug": "business-and-management",
+   "name": "Business and Management",
+   "summary": "Accounting, management, enterprise",
+   "image": "events-boardroom-meeting-6051",
+   "isSample": true
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology",
+   "summary": "Computing and applied science",
+   "image": "campus-building-entrance-6927",
+   "isSample": true
+  },
+  {
+   "slug": "theology-and-humanities",
+   "name": "Theology and Humanities",
+   "summary": "Theology, ministry, humanities",
+   "image": "events-bishop-at-lectern-6107",
+   "isSample": true
+  }
+ ],
+ "campuses": [
+  {
+   "slug": "main",
+   "name": "Lira main campus",
+   "place": "Boroboro, Lira City",
+   "isMain": true,
+   "confirmed": false
+  },
+  {
+   "slug": "second-campus",
+   "name": "Second campus",
+   "place": "To be confirmed",
+   "isMain": false,
+   "confirmed": false
+  },
+  {
+   "slug": "third-campus",
+   "name": "Third campus",
+   "place": "To be confirmed",
+   "isMain": false,
+   "confirmed": false
+  }
+ ],
+ "programme-index": [
+  {
+   "slug": "master-of-arts-in-theology",
+   "name": "Master of Arts in Theology",
+   "level": "masters",
+   "faculty": "theology-and-humanities",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "master-of-education",
+   "name": "Master of Education",
+   "level": "masters",
+   "faculty": "education",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "postgraduate-diploma-in-education",
+   "name": "Postgraduate Diploma in Education",
+   "level": "postgraduate",
+   "faculty": "education",
+   "campuses": [
+    "main"
+   ],
+   "duration": "1 year"
+  },
+  {
+   "slug": "bachelor-of-accounting-and-finance",
+   "name": "Bachelor of Accounting and Finance",
+   "level": "degree",
+   "faculty": "business-and-management",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "bachelor-of-arts-with-education",
+   "name": "Bachelor of Arts with Education",
+   "level": "degree",
+   "faculty": "education",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "bachelor-of-business-administration",
+   "name": "Bachelor of Business Administration",
+   "level": "degree",
+   "faculty": "business-and-management",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "bachelor-of-divinity",
+   "name": "Bachelor of Divinity",
+   "level": "degree",
+   "faculty": "theology-and-humanities",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "bachelor-of-information-technology",
+   "name": "Bachelor of Information Technology",
+   "level": "degree",
+   "faculty": "science-and-technology",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "bachelor-of-science-with-education",
+   "name": "Bachelor of Science with Education",
+   "level": "degree",
+   "faculty": "education",
+   "campuses": [
+    "main"
+   ],
+   "duration": "3 years"
+  },
+  {
+   "slug": "diploma-in-business-administration",
+   "name": "Diploma in Business Administration",
+   "level": "diploma",
+   "faculty": "business-and-management",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "diploma-in-computer-science",
+   "name": "Diploma in Computer Science",
+   "level": "diploma",
+   "faculty": "science-and-technology",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "diploma-in-primary-education",
+   "name": "Diploma in Primary Education",
+   "level": "diploma",
+   "faculty": "education",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "diploma-in-theology",
+   "name": "Diploma in Theology",
+   "level": "diploma",
+   "faculty": "theology-and-humanities",
+   "campuses": [
+    "main"
+   ],
+   "duration": "2 years"
+  },
+  {
+   "slug": "certificate-in-accounting",
+   "name": "Certificate in Accounting",
+   "level": "certificate",
+   "faculty": "business-and-management",
+   "campuses": [
+    "main"
+   ],
+   "duration": "1 year"
+  },
+  {
+   "slug": "certificate-in-christian-ministry",
+   "name": "Certificate in Christian Ministry",
+   "level": "certificate",
+   "faculty": "theology-and-humanities",
+   "campuses": [
+    "main"
+   ],
+   "duration": "1 year"
+  },
+  {
+   "slug": "certificate-in-ict",
+   "name": "Certificate in ICT",
+   "level": "certificate",
+   "faculty": "science-and-technology",
+   "campuses": [
+    "main"
+   ],
+   "duration": "1 year"
+  }
+ ],
+ "page-slugs": [
+  "privacy",
+  "admissions",
+  "gallery",
+  "downloads",
+  "contact",
+  "fees",
+  "student-services",
+  "governance",
+  "about"
+ ],
+ "page": {
+  "privacy": {
+   "id": 9,
+   "title": "Privacy",
+   "slug": "privacy",
+   "template": "privacy",
+   "intro": "How we handle your personal data.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a98fe69547d95345e1e",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample draft for ASUL legal review. All Saints University Lango collects personal data only to answer enquiries and run admissions, in line with the Uganda Data Protection and Privacy Act 2019.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        },
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "What the contact form collects: your name, email address, optional phone number, subject and message. We use it only to reply to you. We also store a one-way hash of your IP address, never the address itself, to limit spam.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        },
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "What analytics collects: privacy-friendly, cookie-free visit statistics (page views and country), with no personal profile and no advertising. Analytics is to be confirmed before launch.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        },
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Who sees it: authorised admissions staff. We do not sell or share your data. WhatsApp chats are handled by WhatsApp under its own policy.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        },
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Your rights: you may ask to see, correct or delete your data by contacting admissions. Contact details and the data controller name are to be confirmed by ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:40.871Z",
+   "createdAt": "2026-12-18T15:54:04.609Z",
+   "_status": "published"
+  },
+  "admissions": {
+   "id": 8,
+   "title": "Admissions",
+   "slug": "admissions",
+   "template": "admissions",
+   "intro": "How to apply in four steps.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a97fe69547d95345e19",
+     "heading": "Apply in four steps",
+     "blockName": null,
+     "items": [
+      {
+       "id": "6b263a97fe69547d95345e15",
+       "title": "Choose a programme",
+       "text": "Sample: browse programmes and check the entry requirements.",
+       "image": null,
+       "href": "/programmes"
+      },
+      {
+       "id": "6b263a97fe69547d95345e16",
+       "title": "Apply online",
+       "text": "Sample: complete the official application form.",
+       "image": null,
+       "href": null
+      },
+      {
+       "id": "6b263a97fe69547d95345e17",
+       "title": "Submit documents",
+       "text": "Sample: send certified copies of your academic documents.",
+       "image": null,
+       "href": null
+      },
+      {
+       "id": "6b263a97fe69547d95345e18",
+       "title": "Confirm and enrol",
+       "text": "Sample: accept your offer and complete registration.",
+       "image": null,
+       "href": null
+      }
+     ],
+     "blockType": "cards"
+    },
+    {
+     "id": "6b263a97fe69547d95345e1a",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample: entry routes, required documents, important dates and fees will be supplied and approved by ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    },
+    {
+     "id": "6b263a97fe69547d95345e1d",
+     "heading": "Questions about applying",
+     "blockName": null,
+     "items": [
+      {
+       "id": "6b263a97fe69547d95345e1b",
+       "question": "When is the next intake?",
+       "answer": "Sample answer. Dates to be confirmed by ASUL."
+      },
+      {
+       "id": "6b263a97fe69547d95345e1c",
+       "question": "How much are the fees?",
+       "answer": "Sample answer. Fees to be confirmed by ASUL."
+      }
+     ],
+     "blockType": "faq"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:39.782Z",
+   "createdAt": "2026-12-18T15:54:04.273Z",
+   "_status": "published"
+  },
+  "gallery": {
+   "id": 7,
+   "title": "Gallery",
+   "slug": "gallery",
+   "template": "gallery",
+   "intro": "Photos from campus and ceremonies.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a97fe69547d95345e14",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Gallery. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:39.546Z",
+   "createdAt": "2026-12-18T15:54:03.856Z",
+   "_status": "published"
+  },
+  "downloads": {
+   "id": 6,
+   "title": "Downloads",
+   "slug": "downloads",
+   "template": "downloads",
+   "intro": "Forms and brochures.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a97fe69547d95345e13",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Downloads. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:39.331Z",
+   "createdAt": "2026-12-18T15:54:03.487Z",
+   "_status": "published"
+  },
+  "contact": {
+   "id": 5,
+   "title": "Contact",
+   "slug": "contact",
+   "template": "contact",
+   "intro": "Talk to admissions.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a97fe69547d95345e12",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Contact. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:39.112Z",
+   "createdAt": "2026-12-18T15:54:03.146Z",
+   "_status": "published"
+  },
+  "fees": {
+   "id": 4,
+   "title": "Fees",
+   "slug": "fees",
+   "template": "fees",
+   "intro": "Fees and how to pay.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a96fe69547d95345e11",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Fees. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:38.851Z",
+   "createdAt": "2026-12-18T15:54:02.746Z",
+   "_status": "published"
+  },
+  "student-services": {
+   "id": 3,
+   "title": "Student services",
+   "slug": "student-services",
+   "template": "student-services",
+   "intro": "Support for students on campus.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a96fe69547d95345e10",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Student services. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:38.729Z",
+   "createdAt": "2026-12-18T15:54:02.280Z",
+   "_status": "published"
+  },
+  "governance": {
+   "id": 2,
+   "title": "Governance",
+   "slug": "governance",
+   "template": "governance",
+   "intro": "Governance and leadership of the university.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a96fe69547d95345e0f",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for Governance. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:38.583Z",
+   "createdAt": "2026-12-18T15:54:01.765Z",
+   "_status": "published"
+  },
+  "about": {
+   "id": 1,
+   "title": "About",
+   "slug": "about",
+   "template": "about",
+   "intro": "About All Saints University Lango.",
+   "heroImage": null,
+   "layout": [
+    {
+     "id": "6b263a96fe69547d95345e0e",
+     "content": {
+      "root": {
+       "type": "root",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "paragraph",
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Sample text for About. Replace with approved content from ASUL.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": "ltr",
+         "textFormat": 0
+        }
+       ],
+       "direction": "ltr"
+      }
+     },
+     "blockName": null,
+     "blockType": "richText"
+    }
+   ],
+   "metaDescription": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:38.249Z",
+   "createdAt": "2026-12-18T15:54:00.706Z",
+   "_status": "published"
+  }
+ },
+ "programme": {
+  "master-of-arts-in-theology": {
+   "id": 16,
+   "name": "Master of Arts in Theology",
+   "slug": "master-of-arts-in-theology",
+   "level": "masters",
+   "faculty": {
+    "id": 4,
+    "name": "Theology and Humanities",
+    "slug": "theology-and-humanities",
+    "summary": "Theology, ministry, humanities",
+    "lead": "Theology, ministry and the humanities, rooted in the Anglican tradition of service.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-bishop-at-lectern-6107",
+    "departments": {
+     "docs": [
+      10,
+      9
+     ],
+     "hasNextPage": false
+    },
+    "order": 4,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.927Z",
+    "createdAt": "2026-12-18T15:53:50.348Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Master of Arts in Theology. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:38.095Z",
+   "createdAt": "2026-12-18T15:53:59.705Z",
+   "_status": "published"
+  },
+  "master-of-education": {
+   "id": 5,
+   "name": "Master of Education",
+   "slug": "master-of-education",
+   "level": "masters",
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      3,
+      2,
+      1
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Master of Education. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.737Z",
+   "createdAt": "2026-12-18T15:53:54.091Z",
+   "_status": "published"
+  },
+  "postgraduate-diploma-in-education": {
+   "id": 4,
+   "name": "Postgraduate Diploma in Education",
+   "slug": "postgraduate-diploma-in-education",
+   "level": "postgraduate",
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      3,
+      2,
+      1
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "1 year",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Postgraduate Diploma in Education. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.642Z",
+   "createdAt": "2026-12-18T15:53:53.409Z",
+   "_status": "published"
+  },
+  "bachelor-of-accounting-and-finance": {
+   "id": 7,
+   "name": "Bachelor of Accounting and Finance",
+   "slug": "bachelor-of-accounting-and-finance",
+   "level": "degree",
+   "faculty": {
+    "id": 2,
+    "name": "Business and Management",
+    "slug": "business-and-management",
+    "summary": "Accounting, management, enterprise",
+    "lead": "Accounting, management and enterprise for a growing northern Uganda economy.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-boardroom-meeting-6051",
+    "departments": {
+     "docs": [
+      6,
+      5,
+      4
+     ],
+     "hasNextPage": false
+    },
+    "order": 2,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.533Z",
+    "createdAt": "2026-12-18T15:53:46.969Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Accounting and Finance. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.923Z",
+   "createdAt": "2026-12-18T15:53:54.923Z",
+   "_status": "published"
+  },
+  "bachelor-of-arts-with-education": {
+   "id": 1,
+   "name": "Bachelor of Arts with Education",
+   "slug": "bachelor-of-arts-with-education",
+   "level": "degree",
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      3,
+      2,
+      1
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Arts with Education. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.194Z",
+   "createdAt": "2026-12-18T15:53:51.418Z",
+   "_status": "published"
+  },
+  "bachelor-of-business-administration": {
+   "id": 6,
+   "name": "Bachelor of Business Administration",
+   "slug": "bachelor-of-business-administration",
+   "level": "degree",
+   "faculty": {
+    "id": 2,
+    "name": "Business and Management",
+    "slug": "business-and-management",
+    "summary": "Accounting, management, enterprise",
+    "lead": "Accounting, management and enterprise for a growing northern Uganda economy.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-boardroom-meeting-6051",
+    "departments": {
+     "docs": [
+      6,
+      5,
+      4
+     ],
+     "hasNextPage": false
+    },
+    "order": 2,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.533Z",
+    "createdAt": "2026-12-18T15:53:46.969Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Business Administration. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.836Z",
+   "createdAt": "2026-12-18T15:53:54.476Z",
+   "_status": "published"
+  },
+  "bachelor-of-divinity": {
+   "id": 13,
+   "name": "Bachelor of Divinity",
+   "slug": "bachelor-of-divinity",
+   "level": "degree",
+   "faculty": {
+    "id": 4,
+    "name": "Theology and Humanities",
+    "slug": "theology-and-humanities",
+    "summary": "Theology, ministry, humanities",
+    "lead": "Theology, ministry and the humanities, rooted in the Anglican tradition of service.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-bishop-at-lectern-6107",
+    "departments": {
+     "docs": [
+      10,
+      9
+     ],
+     "hasNextPage": false
+    },
+    "order": 4,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.927Z",
+    "createdAt": "2026-12-18T15:53:50.348Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Divinity. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.712Z",
+   "createdAt": "2026-12-18T15:53:58.101Z",
+   "_status": "published"
+  },
+  "bachelor-of-information-technology": {
+   "id": 10,
+   "name": "Bachelor of Information Technology",
+   "slug": "bachelor-of-information-technology",
+   "level": "degree",
+   "faculty": {
+    "id": 3,
+    "name": "Science and Technology",
+    "slug": "science-and-technology",
+    "summary": "Computing and applied science",
+    "lead": "Computing and applied science with hands-on lab and project work.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "campus-building-entrance-6927",
+    "departments": {
+     "docs": [
+      8,
+      7
+     ],
+     "hasNextPage": false
+    },
+    "order": 3,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.807Z",
+    "createdAt": "2026-12-18T15:53:48.190Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Information Technology. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.321Z",
+   "createdAt": "2026-12-18T15:53:56.593Z",
+   "_status": "published"
+  },
+  "bachelor-of-science-with-education": {
+   "id": 2,
+   "name": "Bachelor of Science with Education",
+   "slug": "bachelor-of-science-with-education",
+   "level": "degree",
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      3,
+      2,
+      1
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "3 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Bachelor of Science with Education. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.404Z",
+   "createdAt": "2026-12-18T15:53:52.220Z",
+   "_status": "published"
+  },
+  "diploma-in-business-administration": {
+   "id": 8,
+   "name": "Diploma in Business Administration",
+   "slug": "diploma-in-business-administration",
+   "level": "diploma",
+   "faculty": {
+    "id": 2,
+    "name": "Business and Management",
+    "slug": "business-and-management",
+    "summary": "Accounting, management, enterprise",
+    "lead": "Accounting, management and enterprise for a growing northern Uganda economy.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-boardroom-meeting-6051",
+    "departments": {
+     "docs": [
+      6,
+      5,
+      4
+     ],
+     "hasNextPage": false
+    },
+    "order": 2,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.533Z",
+    "createdAt": "2026-12-18T15:53:46.969Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Diploma in Business Administration. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.032Z",
+   "createdAt": "2026-12-18T15:53:55.430Z",
+   "_status": "published"
+  },
+  "diploma-in-computer-science": {
+   "id": 11,
+   "name": "Diploma in Computer Science",
+   "slug": "diploma-in-computer-science",
+   "level": "diploma",
+   "faculty": {
+    "id": 3,
+    "name": "Science and Technology",
+    "slug": "science-and-technology",
+    "summary": "Computing and applied science",
+    "lead": "Computing and applied science with hands-on lab and project work.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "campus-building-entrance-6927",
+    "departments": {
+     "docs": [
+      8,
+      7
+     ],
+     "hasNextPage": false
+    },
+    "order": 3,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.807Z",
+    "createdAt": "2026-12-18T15:53:48.190Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Diploma in Computer Science. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.442Z",
+   "createdAt": "2026-12-18T15:53:57.074Z",
+   "_status": "published"
+  },
+  "diploma-in-primary-education": {
+   "id": 3,
+   "name": "Diploma in Primary Education",
+   "slug": "diploma-in-primary-education",
+   "level": "diploma",
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      3,
+      2,
+      1
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Diploma in Primary Education. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:36.538Z",
+   "createdAt": "2026-12-18T15:53:52.735Z",
+   "_status": "published"
+  },
+  "diploma-in-theology": {
+   "id": 14,
+   "name": "Diploma in Theology",
+   "slug": "diploma-in-theology",
+   "level": "diploma",
+   "faculty": {
+    "id": 4,
+    "name": "Theology and Humanities",
+    "slug": "theology-and-humanities",
+    "summary": "Theology, ministry, humanities",
+    "lead": "Theology, ministry and the humanities, rooted in the Anglican tradition of service.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-bishop-at-lectern-6107",
+    "departments": {
+     "docs": [
+      10,
+      9
+     ],
+     "hasNextPage": false
+    },
+    "order": 4,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.927Z",
+    "createdAt": "2026-12-18T15:53:50.348Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "2 years",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Diploma in Theology. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.853Z",
+   "createdAt": "2026-12-18T15:53:58.579Z",
+   "_status": "published"
+  },
+  "certificate-in-accounting": {
+   "id": 9,
+   "name": "Certificate in Accounting",
+   "slug": "certificate-in-accounting",
+   "level": "certificate",
+   "faculty": {
+    "id": 2,
+    "name": "Business and Management",
+    "slug": "business-and-management",
+    "summary": "Accounting, management, enterprise",
+    "lead": "Accounting, management and enterprise for a growing northern Uganda economy.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-boardroom-meeting-6051",
+    "departments": {
+     "docs": [
+      6,
+      5,
+      4
+     ],
+     "hasNextPage": false
+    },
+    "order": 2,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.533Z",
+    "createdAt": "2026-12-18T15:53:46.969Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "1 year",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Certificate in Accounting. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.229Z",
+   "createdAt": "2026-12-18T15:53:56.120Z",
+   "_status": "published"
+  },
+  "certificate-in-christian-ministry": {
+   "id": 15,
+   "name": "Certificate in Christian Ministry",
+   "slug": "certificate-in-christian-ministry",
+   "level": "certificate",
+   "faculty": {
+    "id": 4,
+    "name": "Theology and Humanities",
+    "slug": "theology-and-humanities",
+    "summary": "Theology, ministry, humanities",
+    "lead": "Theology, ministry and the humanities, rooted in the Anglican tradition of service.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-bishop-at-lectern-6107",
+    "departments": {
+     "docs": [
+      10,
+      9
+     ],
+     "hasNextPage": false
+    },
+    "order": 4,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.927Z",
+    "createdAt": "2026-12-18T15:53:50.348Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "1 year",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Certificate in Christian Ministry. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.976Z",
+   "createdAt": "2026-12-18T15:53:59.042Z",
+   "_status": "published"
+  },
+  "certificate-in-ict": {
+   "id": 12,
+   "name": "Certificate in ICT",
+   "slug": "certificate-in-ict",
+   "level": "certificate",
+   "faculty": {
+    "id": 3,
+    "name": "Science and Technology",
+    "slug": "science-and-technology",
+    "summary": "Computing and applied science",
+    "lead": "Computing and applied science with hands-on lab and project work.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "campus-building-entrance-6927",
+    "departments": {
+     "docs": [
+      8,
+      7
+     ],
+     "hasNextPage": false
+    },
+    "order": 3,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.807Z",
+    "createdAt": "2026-12-18T15:53:48.190Z",
+    "_status": "published"
+   },
+   "departments": [],
+   "campuses": [
+    {
+     "id": 1,
+     "name": "Lira main campus",
+     "slug": "main",
+     "confirmation": {
+      "verified": {
+       "status": "unverified",
+       "by": null,
+       "date": null
+      }
+     },
+     "town": "Boroboro, Lira City",
+     "address": "Canon Lawrence Campus, Boroboro, Lira City",
+     "mapLink": null,
+     "image": "campus-building-entrance-6927",
+     "isMain": true,
+     "order": 1,
+     "isSample": false,
+     "updatedAt": "2026-12-19T08:04:35.116Z",
+     "createdAt": "2026-12-18T15:53:44.284Z",
+     "_status": "published"
+    }
+   ],
+   "duration": {
+    "value": "1 year",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "studyModes": [
+    "day"
+   ],
+   "intakes": {
+    "value": "To be confirmed",
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "fees": {
+    "currency": "UGX",
+    "items": [],
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "entryRequirements": {
+    "value": {
+     "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+       {
+        "type": "paragraph",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+         {
+          "mode": "normal",
+          "text": "Entry requirements will be published once confirmed by the university.",
+          "type": "text",
+          "style": "",
+          "detail": 0,
+          "format": 0,
+          "version": 1
+         }
+        ],
+        "direction": "ltr",
+        "textFormat": 0
+       }
+      ],
+      "direction": "ltr"
+     }
+    },
+    "verified": {
+     "status": "unverified",
+     "by": null,
+     "date": null
+    }
+   },
+   "overview": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Sample overview for the Certificate in ICT. The faculty will supply the approved description.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": "ltr",
+       "textFormat": 0
+      }
+     ],
+     "direction": "ltr"
+    }
+   },
+   "outcomes": [],
+   "brochure": null,
+   "applyUrl": null,
+   "isSample": true,
+   "updatedAt": "2026-12-19T08:04:37.550Z",
+   "createdAt": "2026-12-18T15:53:57.490Z",
+   "_status": "published"
+  }
+ },
+ "faculty-page": {
+  "education": {
+   "faculty": {
+    "id": 1,
+    "name": "Education",
+    "slug": "education",
+    "summary": "Teachers and education leaders",
+    "lead": "Preparing teachers and education leaders for schools across Lango and beyond.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-classroom-session-8760",
+    "departments": {
+     "docs": [
+      {
+       "id": 3,
+       "name": "Department of Educational Management",
+       "slug": "education-educational-management",
+       "faculty": 1,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.500Z",
+       "createdAt": "2026-12-18T15:53:46.174Z"
+      },
+      {
+       "id": 2,
+       "name": "Department of Curriculum and Teaching",
+       "slug": "education-curriculum-and-teaching",
+       "faculty": 1,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.421Z",
+       "createdAt": "2026-12-18T15:53:45.931Z"
+      },
+      {
+       "id": 1,
+       "name": "Department of Foundations of Education",
+       "slug": "education-foundations-of-education",
+       "faculty": 1,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.387Z",
+       "createdAt": "2026-12-18T15:53:45.770Z"
+      }
+     ],
+     "hasNextPage": false
+    },
+    "order": 1,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.326Z",
+    "createdAt": "2026-12-18T15:53:45.473Z",
+    "_status": "published"
+   },
+   "departments": [
+    {
+     "id": 2,
+     "name": "Department of Curriculum and Teaching",
+     "slug": "education-curriculum-and-teaching",
+     "faculty": 1,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.421Z",
+     "createdAt": "2026-12-18T15:53:45.931Z"
+    },
+    {
+     "id": 3,
+     "name": "Department of Educational Management",
+     "slug": "education-educational-management",
+     "faculty": 1,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.500Z",
+     "createdAt": "2026-12-18T15:53:46.174Z"
+    },
+    {
+     "id": 1,
+     "name": "Department of Foundations of Education",
+     "slug": "education-foundations-of-education",
+     "faculty": 1,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.387Z",
+     "createdAt": "2026-12-18T15:53:45.770Z"
+    }
+   ],
+   "programmes": [
+    {
+     "slug": "master-of-education",
+     "name": "Master of Education",
+     "level": "masters",
+     "faculty": "education",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    },
+    {
+     "slug": "postgraduate-diploma-in-education",
+     "name": "Postgraduate Diploma in Education",
+     "level": "postgraduate",
+     "faculty": "education",
+     "campuses": [
+      "main"
+     ],
+     "duration": "1 year"
+    },
+    {
+     "slug": "bachelor-of-arts-with-education",
+     "name": "Bachelor of Arts with Education",
+     "level": "degree",
+     "faculty": "education",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "bachelor-of-science-with-education",
+     "name": "Bachelor of Science with Education",
+     "level": "degree",
+     "faculty": "education",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "diploma-in-primary-education",
+     "name": "Diploma in Primary Education",
+     "level": "diploma",
+     "faculty": "education",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    }
+   ]
+  },
+  "business-and-management": {
+   "faculty": {
+    "id": 2,
+    "name": "Business and Management",
+    "slug": "business-and-management",
+    "summary": "Accounting, management, enterprise",
+    "lead": "Accounting, management and enterprise for a growing northern Uganda economy.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-boardroom-meeting-6051",
+    "departments": {
+     "docs": [
+      {
+       "id": 6,
+       "name": "Department of Entrepreneurship",
+       "slug": "business-and-management-entrepreneurship",
+       "faculty": 2,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.763Z",
+       "createdAt": "2026-12-18T15:53:48.016Z"
+      },
+      {
+       "id": 5,
+       "name": "Department of Management",
+       "slug": "business-and-management-management",
+       "faculty": 2,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.731Z",
+       "createdAt": "2026-12-18T15:53:47.939Z"
+      },
+      {
+       "id": 4,
+       "name": "Department of Accounting and Finance",
+       "slug": "business-and-management-accounting-and-finance",
+       "faculty": 2,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.697Z",
+       "createdAt": "2026-12-18T15:53:47.781Z"
+      }
+     ],
+     "hasNextPage": false
+    },
+    "order": 2,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.533Z",
+    "createdAt": "2026-12-18T15:53:46.969Z",
+    "_status": "published"
+   },
+   "departments": [
+    {
+     "id": 4,
+     "name": "Department of Accounting and Finance",
+     "slug": "business-and-management-accounting-and-finance",
+     "faculty": 2,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.697Z",
+     "createdAt": "2026-12-18T15:53:47.781Z"
+    },
+    {
+     "id": 6,
+     "name": "Department of Entrepreneurship",
+     "slug": "business-and-management-entrepreneurship",
+     "faculty": 2,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.763Z",
+     "createdAt": "2026-12-18T15:53:48.016Z"
+    },
+    {
+     "id": 5,
+     "name": "Department of Management",
+     "slug": "business-and-management-management",
+     "faculty": 2,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.731Z",
+     "createdAt": "2026-12-18T15:53:47.939Z"
+    }
+   ],
+   "programmes": [
+    {
+     "slug": "bachelor-of-accounting-and-finance",
+     "name": "Bachelor of Accounting and Finance",
+     "level": "degree",
+     "faculty": "business-and-management",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "bachelor-of-business-administration",
+     "name": "Bachelor of Business Administration",
+     "level": "degree",
+     "faculty": "business-and-management",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "diploma-in-business-administration",
+     "name": "Diploma in Business Administration",
+     "level": "diploma",
+     "faculty": "business-and-management",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    },
+    {
+     "slug": "certificate-in-accounting",
+     "name": "Certificate in Accounting",
+     "level": "certificate",
+     "faculty": "business-and-management",
+     "campuses": [
+      "main"
+     ],
+     "duration": "1 year"
+    }
+   ]
+  },
+  "science-and-technology": {
+   "faculty": {
+    "id": 3,
+    "name": "Science and Technology",
+    "slug": "science-and-technology",
+    "summary": "Computing and applied science",
+    "lead": "Computing and applied science with hands-on lab and project work.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "campus-building-entrance-6927",
+    "departments": {
+     "docs": [
+      {
+       "id": 8,
+       "name": "Department of Applied Sciences",
+       "slug": "science-and-technology-applied-sciences",
+       "faculty": 3,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.884Z",
+       "createdAt": "2026-12-18T15:53:50.215Z"
+      },
+      {
+       "id": 7,
+       "name": "Department of Computing and IT",
+       "slug": "science-and-technology-computing-and-it",
+       "faculty": 3,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.848Z",
+       "createdAt": "2026-12-18T15:53:49.998Z"
+      }
+     ],
+     "hasNextPage": false
+    },
+    "order": 3,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.807Z",
+    "createdAt": "2026-12-18T15:53:48.190Z",
+    "_status": "published"
+   },
+   "departments": [
+    {
+     "id": 8,
+     "name": "Department of Applied Sciences",
+     "slug": "science-and-technology-applied-sciences",
+     "faculty": 3,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.884Z",
+     "createdAt": "2026-12-18T15:53:50.215Z"
+    },
+    {
+     "id": 7,
+     "name": "Department of Computing and IT",
+     "slug": "science-and-technology-computing-and-it",
+     "faculty": 3,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.848Z",
+     "createdAt": "2026-12-18T15:53:49.998Z"
+    }
+   ],
+   "programmes": [
+    {
+     "slug": "bachelor-of-information-technology",
+     "name": "Bachelor of Information Technology",
+     "level": "degree",
+     "faculty": "science-and-technology",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "diploma-in-computer-science",
+     "name": "Diploma in Computer Science",
+     "level": "diploma",
+     "faculty": "science-and-technology",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    },
+    {
+     "slug": "certificate-in-ict",
+     "name": "Certificate in ICT",
+     "level": "certificate",
+     "faculty": "science-and-technology",
+     "campuses": [
+      "main"
+     ],
+     "duration": "1 year"
+    }
+   ]
+  },
+  "theology-and-humanities": {
+   "faculty": {
+    "id": 4,
+    "name": "Theology and Humanities",
+    "slug": "theology-and-humanities",
+    "summary": "Theology, ministry, humanities",
+    "lead": "Theology, ministry and the humanities, rooted in the Anglican tradition of service.",
+    "dean": {
+     "value": "",
+     "verified": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+     }
+    },
+    "image": "events-bishop-at-lectern-6107",
+    "departments": {
+     "docs": [
+      {
+       "id": 10,
+       "name": "Department of Languages and Social Sciences",
+       "slug": "theology-and-humanities-languages-and-social-sciences",
+       "faculty": 4,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:36.022Z",
+       "createdAt": "2026-12-18T15:53:50.801Z"
+      },
+      {
+       "id": 9,
+       "name": "Department of Theology and Religious Studies",
+       "slug": "theology-and-humanities-theology-and-religious-studies",
+       "faculty": 4,
+       "isSample": true,
+       "updatedAt": "2026-12-19T08:04:35.982Z",
+       "createdAt": "2026-12-18T15:53:50.520Z"
+      }
+     ],
+     "hasNextPage": false
+    },
+    "order": 4,
+    "isSample": true,
+    "updatedAt": "2026-12-19T08:04:35.927Z",
+    "createdAt": "2026-12-18T15:53:50.348Z",
+    "_status": "published"
+   },
+   "departments": [
+    {
+     "id": 10,
+     "name": "Department of Languages and Social Sciences",
+     "slug": "theology-and-humanities-languages-and-social-sciences",
+     "faculty": 4,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:36.022Z",
+     "createdAt": "2026-12-18T15:53:50.801Z"
+    },
+    {
+     "id": 9,
+     "name": "Department of Theology and Religious Studies",
+     "slug": "theology-and-humanities-theology-and-religious-studies",
+     "faculty": 4,
+     "isSample": true,
+     "updatedAt": "2026-12-19T08:04:35.982Z",
+     "createdAt": "2026-12-18T15:53:50.520Z"
+    }
+   ],
+   "programmes": [
+    {
+     "slug": "master-of-arts-in-theology",
+     "name": "Master of Arts in Theology",
+     "level": "masters",
+     "faculty": "theology-and-humanities",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    },
+    {
+     "slug": "bachelor-of-divinity",
+     "name": "Bachelor of Divinity",
+     "level": "degree",
+     "faculty": "theology-and-humanities",
+     "campuses": [
+      "main"
+     ],
+     "duration": "3 years"
+    },
+    {
+     "slug": "diploma-in-theology",
+     "name": "Diploma in Theology",
+     "level": "diploma",
+     "faculty": "theology-and-humanities",
+     "campuses": [
+      "main"
+     ],
+     "duration": "2 years"
+    },
+    {
+     "slug": "certificate-in-christian-ministry",
+     "name": "Certificate in Christian Ministry",
+     "level": "certificate",
+     "faculty": "theology-and-humanities",
+     "campuses": [
+      "main"
+     ],
+     "duration": "1 year"
+    }
+   ]
+  }
+ },
+ "gallery": [
+  {
+   "id": 6,
+   "image": "campus-building-entrance-6927",
+   "caption": "The entrance of a campus building",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:05.316Z",
+   "createdAt": "2026-12-18T15:54:05.315Z"
+  },
+  {
+   "id": 5,
+   "image": "campus-pathway-gardens-6925",
+   "caption": "A paved walkway lined with hedges",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:05.246Z",
+   "createdAt": "2026-12-18T15:54:05.237Z"
+  },
+  {
+   "id": 4,
+   "image": "campus-pathway-6924",
+   "caption": "A paved pathway through the campus gardens",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:05.192Z",
+   "createdAt": "2026-12-18T15:54:05.191Z"
+  },
+  {
+   "id": 3,
+   "image": "graduation-cultural-dancers-6872",
+   "caption": "Cultural dancers at the graduation ceremony",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:05.149Z",
+   "createdAt": "2026-12-18T15:54:05.149Z"
+  },
+  {
+   "id": 2,
+   "image": "graduation-celebration-red-carpet-6885b",
+   "caption": "Graduates and families celebrate on the red carpet",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:05.091Z",
+   "createdAt": "2026-12-18T15:54:05.091Z"
+  },
+  {
+   "id": 1,
+   "image": "graduation-graduates-under-tents-6913",
+   "caption": "Graduates in black and orange gowns before the ceremony tents",
+   "alt": null,
+   "order": 10,
+   "isSample": false,
+   "updatedAt": "2026-12-18T15:54:04.989Z",
+   "createdAt": "2026-12-18T15:54:04.989Z"
+  }
+ ],
+ "downloads": []
+}
