@@ -1,0 +1,5 @@
+.grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+.grid a{display:grid;gap:8px;color:inherit;text-decoration:none}
+.grid a>*:first-child{border-radius:6px;overflow:hidden}
+.grid a:hover .cap{color:var(--purple)}
+.cap{font-size:14px;font-weight:600}

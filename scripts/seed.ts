@@ -101,7 +101,7 @@ const pages: Array<[string, string, string]> = [
   ['Contact', 'contact', 'Talk to admissions.'],
   ['Downloads', 'downloads', 'Forms and brochures.'],
   ['Gallery', 'gallery', 'Photos from campus and ceremonies.'],
-  ['Admissions', 'generic', 'How to apply in four steps.'],
+  ['Admissions', 'admissions', 'How to apply in four steps.'],
   ['Privacy', 'privacy', 'How we handle your personal data.'],
 ]
 for (const [title, template, intro] of pages) {
@@ -109,7 +109,30 @@ for (const [title, template, intro] of pages) {
     title,
     template: template === 'generic' ? 'generic' : template,
     intro,
-    layout: [{ blockType: 'richText', content: lexical([`Sample text for ${title}. Replace with approved content from ASUL.`]) }],
+    layout:
+      template === 'admissions'
+        ? [
+            {
+              blockType: 'cards',
+              heading: 'Apply in four steps',
+              items: [
+                { title: 'Choose a programme', text: 'Sample: browse programmes and check the entry requirements.', href: '/programmes' },
+                { title: 'Apply online', text: 'Sample: complete the official application form.' },
+                { title: 'Submit documents', text: 'Sample: send certified copies of your academic documents.' },
+                { title: 'Confirm and enrol', text: 'Sample: accept your offer and complete registration.' },
+              ],
+            },
+            { blockType: 'richText', content: lexical(['Sample: entry routes, required documents, important dates and fees will be supplied and approved by ASUL.']) },
+            {
+              blockType: 'faq',
+              heading: 'Questions about applying',
+              items: [
+                { question: 'When is the next intake?', answer: 'Sample answer. Dates to be confirmed by ASUL.' },
+                { question: 'How much are the fees?', answer: 'Sample answer. Fees to be confirmed by ASUL.' },
+              ],
+            },
+          ]
+        : [{ blockType: 'richText', content: lexical([`Sample text for ${title}. Replace with approved content from ASUL.`]) }],
     isSample: true,
   })
 }

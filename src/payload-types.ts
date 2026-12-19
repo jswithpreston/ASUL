@@ -398,6 +398,7 @@ export interface Page {
   template?:
     | (
         | 'generic'
+        | 'admissions'
         | 'about'
         | 'governance'
         | 'student-services'

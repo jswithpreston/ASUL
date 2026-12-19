@@ -89,3 +89,75 @@ export const getProgrammeIndex = unstable_cache(
   ['programme-index'],
   { tags: ['programmes', 'faculties', 'campuses'] },
 )
+
+// ───────────── Milestone 3: pages, programme detail, faculties, gallery ─────────────
+import type { Campus, Download, Faculty, Gallery, Page, Programme } from '@/payload-types'
+
+const published = { _status: { equals: 'published' } } as const
+
+export const getPage = unstable_cache(
+  async (slug: string): Promise<Page | null> => {
+    const { docs } = await (await payload()).find({ collection: 'pages', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 2 })
+    return docs[0] ?? null
+  },
+  ['page'],
+  { tags: ['pages', 'downloads'] },
+)
+
+export const getPageSlugs = unstable_cache(
+  async (): Promise<string[]> => {
+    const { docs } = await (await payload()).find({ collection: 'pages', where: published, limit: 100, depth: 0, pagination: false, select: { slug: true } })
+    return docs.map((d) => d.slug)
+  },
+  ['page-slugs'],
+  { tags: ['pages'] },
+)
+
+export type ProgrammeFull = Omit<Programme, 'faculty' | 'campuses' | 'brochure'> & {
+  faculty: Faculty
+  campuses: Campus[]
+  brochure?: Download | null
+}
+
+export const getProgramme = unstable_cache(
+  async (slug: string): Promise<ProgrammeFull | null> => {
+    const { docs } = await (await payload()).find({ collection: 'programmes', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 1 })
+    return (docs[0] as unknown as ProgrammeFull) ?? null
+  },
+  ['programme'],
+  { tags: ['programmes', 'faculties', 'campuses', 'downloads'] },
+)
+
+export const getFacultyPage = unstable_cache(
+  async (slug: string) => {
+    const p = await payload()
+    const { docs } = await p.find({ collection: 'faculties', where: { slug: { equals: slug }, ...published }, limit: 1, depth: 1 })
+    const faculty = docs[0]
+    if (!faculty) return null
+    const [{ docs: departments }, index] = await Promise.all([
+      p.find({ collection: 'departments', where: { faculty: { equals: faculty.id } }, limit: 50, depth: 0, pagination: false, sort: 'name' }),
+      getProgrammeIndex(),
+    ])
+    return { faculty: faculty as Faculty, departments, programmes: index.filter((x) => x.faculty === slug) }
+  },
+  ['faculty-page'],
+  { tags: ['faculties', 'programmes', 'campuses'] },
+)
+
+export const getGallery = unstable_cache(
+  async (): Promise<Gallery[]> => {
+    const { docs } = await (await payload()).find({ collection: 'gallery', sort: 'order', limit: 20, depth: 0, pagination: false })
+    return docs
+  },
+  ['gallery'],
+  { tags: ['gallery'] },
+)
+
+export const getDownloads = unstable_cache(
+  async (): Promise<Download[]> => {
+    const { docs } = await (await payload()).find({ collection: 'downloads', sort: 'title', limit: 100, depth: 0, pagination: false })
+    return docs
+  },
+  ['downloads'],
+  { tags: ['downloads'] },
+)

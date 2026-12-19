@@ -1,0 +1,7 @@
+.hero{border-bottom:4px solid var(--orange);padding:40px 0 56px}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.lead{font-size:20px;max-width:640px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+.img{border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(23,20,30,.18)}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}

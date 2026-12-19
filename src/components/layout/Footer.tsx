@@ -29,7 +29,7 @@ export async function Footer() {
             <h4>The university</h4>
             <ul>
               <li><Link href="/about">About ASUL</Link></li>
-              <li><Link href="/about/governance">Governance</Link></li>
+              <li><Link href="/governance">Governance</Link></li>
               <li><Link href="/faculties">Faculties</Link></li>
               <li><Link href="/gallery">Gallery</Link></li>
             </ul>
