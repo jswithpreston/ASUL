@@ -1,0 +1,53 @@
+.header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.inner{display:flex;align-items:center;gap:18px;min-height:var(--header-height);position:relative}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;margin-right:auto}
+.brandName{display:block;font-weight:800;font-size:19px;line-height:1.1;color:var(--purple)}
+.brandSub{display:block;font-size:12px;font-weight:700;color:var(--green);letter-spacing:.08em}
+
+.nav{display:flex;gap:2px}
+.nav>a,.ddt{padding:10px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+.nav>a:hover,.ddt:hover{color:var(--purple)}
+.nav>a[aria-current=page],.cur{color:var(--purple);border-bottom-color:var(--orange)}
+.dd{position:static}
+.ddt{gap:5px;background:none;border:0;border-bottom:2px solid transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.ddt svg{width:14px;height:14px;transition:transform .25s}
+.open .ddt svg{transform:rotate(180deg)}
+
+.panel{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:0 0 10px 10px;box-shadow:0 24px 48px rgba(47,23,74,.16);padding:26px;gap:26px;grid-template-columns:repeat(3,minmax(0,1fr)) 260px;display:none;z-index:35}
+/* display:none while closed also stops the faculty thumbnails from loading until the menu opens */
+.open .panel{display:grid;animation:panelIn .2s ease-out}
+@keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panelFaculties{grid-template-columns:repeat(2,minmax(0,1fr)) 260px}
+.panel h4{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.col{display:grid;align-content:start;gap:2px}
+.col a{display:flex;justify-content:space-between;gap:8px;padding:10px;margin-inline:-10px;border-radius:6px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;transition:background .15s,color .15s,padding .15s}
+.col a:hover{background:var(--tint-green-hover);color:var(--green);padding-left:14px}
+.col a small{color:var(--muted);font-weight:500}
+.fc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:10px;margin:-10px;border-radius:8px;text-decoration:none;color:var(--ink);transition:background .15s}
+.fc:hover{background:var(--tint-green-hover)}
+.fcImg{width:64px;height:64px;border-radius:6px;overflow:hidden}
+.fc b{display:block;color:var(--purple-dark);font-size:16px}
+.fc span span{font-size:13px;color:var(--muted);line-height:1.4}
+.cta{background:var(--purple);color:#fff;border-radius:8px;padding:20px;display:grid;gap:10px;align-content:start}
+.cta b{font-size:18px;line-height:1.25}
+.cta p{font-size:14px;color:#E9E1F1}
+.all{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;display:flex;gap:22px;flex-wrap:wrap;font-weight:700;font-size:15px}
+.all a{color:var(--green);text-decoration:none}
+.all a:hover{text-decoration:underline}
+
+.burger{display:none;width:48px;height:48px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--purple);cursor:pointer;align-items:center;justify-content:center}
+
+@media(max-width:1020px){
+  .apply{display:none}
+  .burger{display:inline-flex}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--green);flex-direction:column;gap:0;padding:8px 20px 20px;max-height:calc(100vh - 110px);overflow:auto}
+  .navOpen{display:flex}
+  .nav>a,.ddt{color:#fff;border-bottom:1px solid rgba(255,255,255,.14);padding:14px 0;width:100%;justify-content:space-between;font-size:16px}
+  .nav>a:hover,.ddt:hover{color:#fff}
+  .nav>a[aria-current=page],.cur{color:var(--orange-light);border-bottom-color:rgba(255,255,255,.14)}
+  .panel{position:static;box-shadow:none;border:0;border-radius:8px;padding:16px;margin:8px 0 6px;grid-template-columns:minmax(0,1fr)}
+  .open .panel{animation:none}
+  .cta{display:none}
+  .fcImg{width:48px;height:48px}
+  .fc{grid-template-columns:48px minmax(0,1fr)}
+}

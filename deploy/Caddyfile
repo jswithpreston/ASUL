@@ -1,0 +1,13 @@
+# Behind Cloudflare (Full strict) using a Cloudflare origin certificate.
+# Replace the host below with the real domain/staging host.
+{$SITE_HOST:localhost} {
+	tls /etc/caddy/certs/origin.pem /etc/caddy/certs/origin.key
+	encode zstd gzip
+	reverse_proxy app:3000
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}
