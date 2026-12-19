@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
-    "build": "pnpm guard && cross-env NODE_OPTIONS=\"--no-deprecation --max-old-space-size=8000\" next build",
+    "build": "node scripts/preview-media.mjs unpack && pnpm guard && cross-env NODE_OPTIONS=\"--no-deprecation --max-old-space-size=8000\" next build",
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "lint": "cross-env NODE_OPTIONS=--no-deprecation eslint .",
     "typecheck": "tsc --noEmit",
@@ -22,6 +22,7 @@
     "budget": "node scripts/measure-budget.mjs",
     "seed": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/seed.ts",
     "mock:dump": "cross-env NO_NEXT_CACHE=1 NODE_OPTIONS=--no-deprecation payload run scripts/dump-mock.ts",
+    "media:preview": "node scripts/preview-media.mjs pack",
     "guard": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/guard.ts",
     "content-report": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/content-report.ts",
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate"
