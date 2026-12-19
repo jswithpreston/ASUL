@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
+import { JsonLd } from '@/components/ui/JsonLd'
 import { getCampuses, getFaculties, getSite } from '@/lib/content'
 import { LEVELS } from '@/lib/levels'
 import { media } from '@/lib/media'
+import { universityLd } from '@/lib/seo'
 import styles from './home.module.css'
 
 const QUICK = [
@@ -23,6 +25,7 @@ export default async function HomePage() {
   const [site, faculties, campuses] = await Promise.all([getSite(), getFaculties(), getCampuses()])
   return (
     <>
+      <JsonLd data={universityLd(site, '/brand/crest.webp')} />
       <section className={styles.hero}>
         <div className={`w ${styles.grid}`}>
           <div className="stack" style={{ gap: 22 }}>

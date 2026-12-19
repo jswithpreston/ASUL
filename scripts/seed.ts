@@ -110,7 +110,20 @@ for (const [title, template, intro] of pages) {
     template: template === 'generic' ? 'generic' : template,
     intro,
     layout:
-      template === 'admissions'
+      template === 'privacy'
+        ? [
+            {
+              blockType: 'richText',
+              content: lexical([
+                'Sample draft for ASUL legal review. All Saints University Lango collects personal data only to answer enquiries and run admissions, in line with the Uganda Data Protection and Privacy Act 2019.',
+                'What the contact form collects: your name, email address, optional phone number, subject and message. We use it only to reply to you. We also store a one-way hash of your IP address, never the address itself, to limit spam.',
+                'What analytics collects: privacy-friendly, cookie-free visit statistics (page views and country), with no personal profile and no advertising. Analytics is to be confirmed before launch.',
+                'Who sees it: authorised admissions staff. We do not sell or share your data. WhatsApp chats are handled by WhatsApp under its own policy.',
+                'Your rights: you may ask to see, correct or delete your data by contacting admissions. Contact details and the data controller name are to be confirmed by ASUL.',
+              ]),
+            },
+          ]
+        : template === 'admissions'
         ? [
             {
               blockType: 'cards',

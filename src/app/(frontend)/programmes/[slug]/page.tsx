@@ -3,10 +3,12 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Fact } from '@/components/ui/Fact'
 import { PageHero } from '@/components/ui/PageHero'
+import { JsonLd } from '@/components/ui/JsonLd'
 import { Rich } from '@/components/ui/Rich'
 import { downloadHref, fileSize } from '@/components/blocks/Blocks'
 import { getProgramme, getProgrammeIndex, getSite } from '@/lib/content'
 import { LEVELS } from '@/lib/levels'
+import { courseLd } from '@/lib/seo'
 import { whatsappHref } from '@/lib/site'
 import styles from './programme.module.css'
 
@@ -46,6 +48,7 @@ export default async function ProgrammePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={courseLd(site, { name: p.name, slug: p.slug, level, description: `${p.name} (${level}) at ${site.name}, Faculty of ${p.faculty.name}.` })} />
       <PageHero
         crumbs={[{ href: '/programmes', label: 'Programmes' }, { label: p.name }]}
         eyebrow={`Faculty of ${p.faculty.name} · ${level}`}
