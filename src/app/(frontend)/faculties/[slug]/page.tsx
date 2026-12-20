@@ -31,7 +31,7 @@ export default async function FacultyPage({ params }: Props) {
         title={`Faculty of ${faculty.name}`}
         lead={faculty.lead}
         image={faculty.image}
-        actions={<Link className="btn btn-primary" href={`/programmes?faculty=${faculty.slug}`}>All {faculty.name} programmes <span aria-hidden="true">→</span></Link>}
+        actions={<Link className="btn btn-primary" href={`/programmes?faculty=${faculty.slug}`}>All {faculty.name} programmes <span className="arr" aria-hidden="true">→</span></Link>}
       />
       <div className={`w sec ${styles.two}`}>
         <div className="stack" style={{ gap: 40 }}>

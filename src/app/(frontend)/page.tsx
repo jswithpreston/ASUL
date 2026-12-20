@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
+import { CountUp } from '@/components/ui/CountUp'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { getCampuses, getFaculties, getProgrammeIndex, getSite } from '@/lib/content'
 import { IS_LIVE } from '@/lib/features'
@@ -27,12 +28,12 @@ const STEPS = [
   { title: 'Apply', text: 'Submit the university’s official application link.' },
 ]
 
-/** Placeholder figures: shown only on preview builds, never on the live site (they are not verified facts). */
+/** DUMMY figures for presentation only (preview builds): replace with verified numbers before launch. */
 const STATS = [
-  { value: '[00]', label: 'Academic programmes' },
-  { value: '[00]', label: 'Faculties and schools' },
-  { value: '[0,000]', label: 'Students enrolled' },
-  { value: '[00]', label: 'Years of service' },
+  { value: 48, suffix: '+', label: 'Academic programmes' },
+  { value: 4, suffix: '', label: 'Faculties and schools' },
+  { value: 3200, suffix: '+', label: 'Students enrolled' },
+  { value: 15, suffix: '', label: 'Years of service' },
 ]
 
 const TAG: Record<LevelSlug, string> = {
@@ -62,12 +63,12 @@ export default async function HomePage() {
           <div className="stack" style={{ gap: 22 }}>
             <div className="eyebrow">{site.name} · Lira</div>
             <h1 className={styles.title}>
-              Find the programme
+              Rooted in Lango.
               <br />
-              that fits your calling.
+              Ready for the world.
             </h1>
             <p className={`${styles.lead} muted`}>
-              Search certificates, diplomas, degrees and postgraduate study at a university grounded in faith, integrity and service.
+              A faith-founded university where you grow in knowledge, character and service. Find your programme and apply in a few minutes.
             </p>
             {/* Plain GET form: works without JavaScript and adds none to the page. */}
             <form action="/programmes" method="get" role="search" className={styles.finder}>
@@ -87,7 +88,7 @@ export default async function HomePage() {
               <div className={styles.searchRow}>
                 <input name="q" type="search" aria-label="Search programmes" placeholder="Try “education”, “business”, “theology”" />
                 <button className="btn btn-primary" type="submit">
-                  Search <span aria-hidden="true">→</span>
+                  Search <span className="arr" aria-hidden="true">→</span>
                 </button>
               </div>
               <p className={styles.showing}>
@@ -117,7 +118,7 @@ export default async function HomePage() {
               <Link href={q.href}>
                 <b>{q.title}</b>
                 <span className="muted">{q.text}</span>
-                <span className={styles.arrow} aria-hidden="true">→</span>
+                <span className={`arr ${styles.arrow}`} aria-hidden="true">→</span>
               </Link>
             </li>
           ))}
@@ -125,7 +126,7 @@ export default async function HomePage() {
             <a href={whatsappHref(site)} target="_blank" rel="noopener noreferrer">
               <b>Chat on WhatsApp</b>
               <span className="muted">Ask admissions a question now</span>
-              <span className={styles.arrow} aria-hidden="true">→</span>
+              <span className={`arr ${styles.arrow}`} aria-hidden="true">→</span>
             </a>
           </li>
         </ul>
@@ -151,7 +152,7 @@ export default async function HomePage() {
               {IS_LIVE ? '' : ' [Approved welcome text to be supplied.]'}
             </p>
             <div className="row">
-              <Link className="btn btn-purple" href="/about">Our story <span aria-hidden="true">→</span></Link>
+              <Link className="btn btn-purple" href="/about">Our story <span className="arr" aria-hidden="true">→</span></Link>
               <Link className="btn btn-outline" href="/about">Mission, vision and values</Link>
             </div>
           </div>
@@ -166,12 +167,12 @@ export default async function HomePage() {
             <ul className={styles.statGrid}>
               {STATS.map((s) => (
                 <li key={s.label}>
-                  <b>{s.value}</b>
+                  <b><CountUp value={s.value} suffix={s.suffix} /></b>
                   <span>{s.label}</span>
                 </li>
               ))}
             </ul>
-            <p className={styles.note}>Figures are placeholders until the university supplies verified numbers.</p>
+            <p className={styles.note}>Sample figures for presentation only. They are replaced with verified numbers before launch.</p>
           </div>
         </section>
       )}
@@ -183,7 +184,7 @@ export default async function HomePage() {
             <div className="eyebrow">Programmes</div>
             <h2>Study at every level.</h2>
           </div>
-          <Link className="btn btn-outline" href="/programmes">All programmes <span aria-hidden="true">→</span></Link>
+          <Link className="btn btn-outline" href="/programmes">All programmes <span className="arr" aria-hidden="true">→</span></Link>
         </div>
         <ul className={styles.progs}>
           {shown.map((p) => (
@@ -194,7 +195,7 @@ export default async function HomePage() {
                   <span className="muted">Faculty of {facName.get(p.faculty) ?? p.faculty} · {p.duration}</span>
                 </span>
                 <span className={`${styles.tag} ${styles[TAG[p.level]]}`}>{levelLabel(p.level)}</span>
-                <span className={styles.arrow} aria-hidden="true">→</span>
+                <span className={`arr ${styles.arrow}`} aria-hidden="true">→</span>
               </Link>
             </li>
           ))}
@@ -227,8 +228,8 @@ export default async function HomePage() {
                     {count > 0 ? `${count} ${IS_LIVE ? '' : 'sample '}programmes offered` : 'Programmes to be confirmed'}
                   </p>
                   <div className={styles.links}>
-                    <Link href={`/programmes?campus=${c.slug}`}>Programmes here →</Link>
-                    {c.isMain && <a href={maps} target="_blank" rel="noopener noreferrer">Directions →</a>}
+                    <Link href={`/programmes?campus=${c.slug}`}>Programmes here <span className="arr" aria-hidden="true">→</span></Link>
+                    {c.isMain && <a href={maps} target="_blank" rel="noopener noreferrer">Directions <span className="arr" aria-hidden="true">→</span></a>}
                   </div>
                 </div>
               </li>
@@ -253,7 +254,7 @@ export default async function HomePage() {
                 <div className={styles.cardBody}>
                   <h3>{f.name}</h3>
                   <p className="muted">{f.summary}</p>
-                  <b className={styles.more}>View faculty <span aria-hidden="true">→</span></b>
+                  <b className={styles.more}>View faculty <span className="arr" aria-hidden="true">→</span></b>
                 </div>
               </Link>
             </li>
@@ -270,7 +271,7 @@ export default async function HomePage() {
               <div className={`${styles.eyebrowDark}`}>Admissions</div>
               <h2>Your path to ASUL in four steps.</h2>
             </div>
-            <Link className="btn btn-purple" href={site.applyUrl.value}>Start your application <span aria-hidden="true">→</span></Link>
+            <Link className="btn btn-purple" href={site.applyUrl.value}>Start your application <span className="arr" aria-hidden="true">→</span></Link>
           </div>
           <ol className={styles.steps}>
             {STEPS.map((s, i) => (
@@ -302,7 +303,7 @@ export default async function HomePage() {
           <h2>Your future starts in Lira.</h2>
           <p className="muted">Talk to admissions today, or start your application online.</p>
           <div className="row" style={{ justifyContent: 'center' }}>
-            <Link className="btn btn-purple" href={site.applyUrl.value}>Apply now <span aria-hidden="true">→</span></Link>
+            <Link className="btn btn-purple" href={site.applyUrl.value}>Apply now <span className="arr" aria-hidden="true">→</span></Link>
             <a className="btn btn-primary" href={whatsappHref(site)} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
           </div>
         </div>

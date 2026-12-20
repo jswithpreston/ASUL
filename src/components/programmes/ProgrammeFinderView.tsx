@@ -91,7 +91,7 @@ export function ProgrammeFinderView({ filters, results, faculties, campuses, onC
                     {p.duration} · {p.campuses.map((c) => campName.get(c) ?? c).join(', ')}
                   </span>
                 </span>
-                <span aria-hidden="true" className={styles.arrow}>→</span>
+                <span aria-hidden="true" className={`arr ${styles.arrow}`}>→</span>
               </Link>
             </li>
           ))}

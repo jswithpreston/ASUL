@@ -28,7 +28,7 @@ proposal (UGX 2,000,000): anything outside Phase 1 is a change request, flag it 
 - White backgrounds only. Green/purple/orange are accents. No cream/sage/lavender fills, no dark mode,
   no dark hero. Orange `#F28C28` is never body text (use `--orange-text`). Text must pass WCAG 4.5:1.
 - Figtree only (next/font), weights 400-800. No serif.
-- Level order everywhere: Masters, Postgraduate diploma, Bachelor's degree, Diploma, Certificate.
+- Level order everywhere: Masters, Postgraduate, Bachelor's, Diploma, Certificate.
 - Motion: opacity/transform only, 150-300 ms, off under `prefers-reduced-motion`.
 - No Tailwind, CSS-in-JS, UI kit, animation lib, carousel/slider, chat widget, push script.
 - Images: image-engine only (`<Picture manifest image slot>`); `images.unoptimized`; never originals in git.

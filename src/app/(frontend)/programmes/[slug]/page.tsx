@@ -57,7 +57,7 @@ export default async function ProgrammePage({ params }: Props) {
         image={p.faculty.image}
         actions={
           <>
-            <Link className="btn btn-apply" href={applyHref}>Apply now <span aria-hidden="true">→</span></Link>
+            <Link className="btn btn-apply" href={applyHref}>Apply now <span className="arr" aria-hidden="true">→</span></Link>
             {brochure && <a className="btn btn-outline" href={downloadHref(brochure)} download>Brochure ({fileSize(brochure.filesize)})</a>}
           </>
         }
@@ -122,7 +122,7 @@ export default async function ProgrammePage({ params }: Props) {
           <div className="card" style={{ padding: 22 }}>
             <h3>Ready to apply?</h3>
             <p className="muted">Applications are made through the university’s official form.</p>
-            <Link className="btn btn-apply" href={applyHref}>Apply now <span aria-hidden="true">→</span></Link>
+            <Link className="btn btn-apply" href={applyHref}>Apply now <span className="arr" aria-hidden="true">→</span></Link>
             <a className="btn btn-outline" href={whatsappHref(site)} target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
           </div>
           {!!related.length && (

@@ -75,7 +75,7 @@ export function NavMenu({ aboutPanel, programmesPanel, facultiesPanel, applyHref
 
   const dropdown = (id: MenuId, label: string, href: string, panel: ReactNode) => (
     <div
-      className={`${styles.dd} ${id === 'about' ? styles.ddSmall : ''} ${open === id ? styles.open : ''}`}
+      className={`${styles.dd} ${open === id ? styles.open : ''}`}
       onMouseEnter={() => enter(id)}
       onMouseLeave={() => leave(id)}
     >
