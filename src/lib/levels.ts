@@ -1,6 +1,6 @@
 /**
  * Official ASUL level order (from ASUL):
- * Masters → Postgraduate diploma → Bachelor's degree → Diploma → Certificate.
+ * Masters → Postgraduate → Bachelor's → Diploma → Certificate.
  * Use LEVELS everywhere: menus, filters, selects, lists and sorting.
  */
 export const LEVEL_ORDER = ['masters', 'postgraduate', 'degree', 'diploma', 'certificate'] as const
@@ -10,10 +10,10 @@ export const LEVELS: ReadonlyArray<{ slug: LevelSlug; label: string; blurb: stri
   { slug: 'masters', label: 'Masters', blurb: 'Advanced study and research' },
   {
     slug: 'postgraduate',
-    label: 'Postgraduate diploma',
+    label: 'Postgraduate',
     blurb: 'Professional study after a degree',
   },
-  { slug: 'degree', label: 'Bachelor’s degree', blurb: 'Full undergraduate programmes' },
+  { slug: 'degree', label: 'Bachelor’s', blurb: 'Full undergraduate programmes' },
   { slug: 'diploma', label: 'Diploma', blurb: 'Career-ready study' },
   { slug: 'certificate', label: 'Certificate', blurb: 'Short, practical starting points' },
 ]

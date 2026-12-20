@@ -24,7 +24,7 @@ export default async function AdmissionsPage() {
         image={page.heroImage}
         actions={
           <>
-            <Link className="btn btn-apply" href={site.applyUrl.value}>Apply now <span aria-hidden="true">→</span></Link>
+            <Link className="btn btn-apply" href={site.applyUrl.value}>Apply now <span className="arr" aria-hidden="true">→</span></Link>
             <Link className="btn btn-outline" href="/programmes">Find your programme</Link>
           </>
         }

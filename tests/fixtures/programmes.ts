@@ -8,7 +8,7 @@ const rows: Array<[string, string, ProgrammeIndexEntry['level'], string]> = [
   ['Bachelor of Arts with Education', 'education', 'degree', '3 years'],
   ['Bachelor of Science with Education', 'education', 'degree', '3 years'],
   ['Diploma in Primary Education', 'education', 'diploma', '2 years'],
-  ['Postgraduate Diploma in Education', 'education', 'postgraduate', '1 year'],
+  ['Postgraduate Studies in Education', 'education', 'postgraduate', '1 year'],
   ['Master of Education', 'education', 'masters', '2 years'],
   ['Bachelor of Business Administration', 'business-and-management', 'degree', '3 years'],
   ['Bachelor of Accounting and Finance', 'business-and-management', 'degree', '3 years'],

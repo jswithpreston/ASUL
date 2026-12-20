@@ -119,7 +119,7 @@ export function Blocks({ blocks, numbered = false }: { blocks?: Block[] | null; 
                   <h2>{b.heading}</h2>
                   {b.text && <p className="muted">{b.text}</p>}
                 </div>
-                <Link className="btn btn-apply" href={b.href}>{b.buttonLabel} <span aria-hidden="true">→</span></Link>
+                <Link className="btn btn-apply" href={b.href}>{b.buttonLabel} <span className="arr" aria-hidden="true">→</span></Link>
               </section>
             )
           default:

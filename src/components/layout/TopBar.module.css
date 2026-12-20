@@ -7,3 +7,10 @@
 .links a,.links>span{display:inline-flex;align-items:center;gap:5px}
 .icon{width:14px;height:14px;flex:none;color:var(--orange-light)}
 @media(max-width:1020px){.desktop{display:none!important}}
+@media(max-width:1020px){
+  .inner{flex-wrap:nowrap}
+  .links{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:12px}
+  .links>span[aria-hidden=true]{display:none}
+  .links>span:last-child,.links>span:not([aria-hidden]){min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .links a{flex:none;white-space:nowrap}
+}

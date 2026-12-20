@@ -103,8 +103,8 @@
    "duration": "2 years"
   },
   {
-   "slug": "postgraduate-diploma-in-education",
-   "name": "Postgraduate Diploma in Education",
+   "slug": "postgraduate-studies-in-education",
+   "name": "Postgraduate Studies in Education",
    "level": "postgraduate",
    "faculty": "education",
    "campuses": [
@@ -1160,10 +1160,10 @@
    "createdAt": "2026-12-18T15:53:54.091Z",
    "_status": "published"
   },
-  "postgraduate-diploma-in-education": {
+  "postgraduate-studies-in-education": {
    "id": 4,
-   "name": "Postgraduate Diploma in Education",
-   "slug": "postgraduate-diploma-in-education",
+   "name": "Postgraduate Studies in Education",
+   "slug": "postgraduate-studies-in-education",
    "level": "postgraduate",
    "faculty": {
     "id": 1,
@@ -1299,7 +1299,7 @@
        "children": [
         {
          "mode": "normal",
-         "text": "Sample overview for the Postgraduate Diploma in Education. The faculty will supply the approved description.",
+         "text": "Sample overview for the Postgraduate Studies in Education. The faculty will supply the approved description.",
          "type": "text",
          "style": "",
          "detail": 0,
@@ -3519,8 +3519,8 @@
      "duration": "2 years"
     },
     {
-     "slug": "postgraduate-diploma-in-education",
-     "name": "Postgraduate Diploma in Education",
+     "slug": "postgraduate-studies-in-education",
+     "name": "Postgraduate Studies in Education",
      "level": "postgraduate",
      "faculty": "education",
      "campuses": [

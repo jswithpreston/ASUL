@@ -15,11 +15,11 @@
 .searchRow input{flex:1;min-width:0;font:inherit;font-size:16px;min-height:48px;border:1px solid var(--line);border-radius:4px;padding:0 14px;background:#fff;color:var(--ink)}
 .showing{font-size:14px;color:var(--muted)}
 
-/* hero art: photo in a shield, green shield behind, orange badge */
-.art{position:relative;min-height:420px;padding:0 0 40px 24px}
-.artGreen{position:absolute;right:0;top:36px;bottom:0;width:62%;background:var(--green);clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%)}
-.artPhoto{position:relative;width:78%;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%);background:#fff}
-.badge{position:absolute;left:0;bottom:12px;background:var(--orange);color:var(--purple-dark);padding:12px 16px;border-radius:4px;display:grid;gap:2px;font-size:13px;box-shadow:0 10px 24px rgba(23,20,30,.2);max-width:220px}
+/* hero art: photo with a green block offset behind it and an orange badge overlapping the corner */
+.art{position:relative;padding:0 40px 48px 0}
+.artGreen{position:absolute;top:54px;left:90px;right:0;bottom:0;background:var(--green);border-radius:6px}
+.artPhoto{position:relative;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(23,20,30,.18);background:#fff}
+.badge{position:absolute;left:-18px;bottom:72px;background:var(--orange);color:var(--purple-dark);padding:14px 18px;border-radius:4px;display:grid;gap:2px;font-size:14px;box-shadow:0 10px 24px rgba(23,20,30,.2);max-width:300px}
 .badge b{font-size:15px}
 
 /* quick links */
@@ -44,7 +44,7 @@
 .statGrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .statGrid li{border-top:2px solid rgba(255,255,255,.35);padding-top:12px;display:grid;gap:4px}
 .statGrid b{font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--orange-light);line-height:1.1}
-.statGrid span{font-size:14px;color:#E2EFE6}
+.statGrid li>span{font-size:14px;color:#E2EFE6}
 .note{margin-top:22px;font-size:13px;color:#E2EFE6}
 
 /* section heads */
@@ -94,7 +94,7 @@
 
 @media(max-width:1020px){
   .heroGrid,.welcome{grid-template-columns:minmax(0,1fr);gap:36px}
-  .art{min-height:0;max-width:520px}
+  .art{max-width:560px}
   .quick{grid-template-columns:repeat(2,minmax(0,1fr))}
   .quick li:nth-child(3){border-left:0}
   .quick li:nth-child(n+3){border-top:1px solid var(--line)}
@@ -103,6 +103,7 @@
 }
 @media(max-width:560px){
   .hero{padding:32px 0 48px}
+  .badge{left:0;bottom:64px}
   .searchRow{flex-direction:column}
   .quick{grid-template-columns:minmax(0,1fr)}
   .quick li+li{border-left:0;border-top:1px solid var(--line)}

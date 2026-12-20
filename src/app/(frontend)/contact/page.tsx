@@ -24,7 +24,7 @@ export default async function ContactPage() {
             <div><label htmlFor="c-subject">Subject</label><input id="c-subject" name="subject" required minLength={3} maxLength={160} /></div>
             <div className={styles.wide}><label htmlFor="c-message">Message</label><textarea id="c-message" name="message" required minLength={10} maxLength={4000} rows={6} /></div>
             <div className={styles.trap} aria-hidden="true"><label htmlFor="c-web">Leave this empty</label><input id="c-web" name="website" tabIndex={-1} autoComplete="off" /></div>
-            <div className={styles.wide}><button className="btn btn-primary" type="submit">Send enquiry <span aria-hidden="true">→</span></button></div>
+            <div className={styles.wide}><button className="btn btn-primary" type="submit">Send enquiry <span className="arr" aria-hidden="true">→</span></button></div>
           </form>
           <div style={{ marginTop: 40 }}><Blocks blocks={page?.layout} /></div>
         </section>
@@ -40,7 +40,7 @@ export default async function ContactPage() {
             <p><a href={telHref(site.phoneMain.value)}><Fact fact={{ value: site.phoneMain.value, verified: site.phoneMain.verified ? { status: 'verified' } : null }} /></a></p>
             <p>Admissions: <a href={telHref(site.phoneAdmissions.value)}><Fact fact={{ value: site.phoneAdmissions.value, verified: site.phoneAdmissions.verified ? { status: 'verified' } : null }} /></a></p>
             <p className="muted">{site.address}<br />{site.poBox}</p>
-            <a href={map} target="_blank" rel="noopener noreferrer">Open in Google Maps →</a>
+            <a href={map} target="_blank" rel="noopener noreferrer">Open in Google Maps <span className="arr" aria-hidden="true">→</span></a>
           </div>
           <div className="card" style={{ padding: 22, display: 'grid', gap: 8 }}>
             <h3>Campuses</h3>

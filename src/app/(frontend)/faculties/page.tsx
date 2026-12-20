@@ -26,7 +26,7 @@ export default async function FacultiesPage() {
                 <div className={styles.body}>
                   <h2>{f.name}</h2>
                   <p className="muted">{f.summary}</p>
-                  <b className={styles.more}>View faculty <span aria-hidden="true">→</span></b>
+                  <b className={styles.more}>View faculty <span className="arr" aria-hidden="true">→</span></b>
                 </div>
               </Link>
             </li>
