@@ -14,7 +14,7 @@ module.exports = {
         'http://localhost:3000/fees',
         'http://localhost:3000/gallery',
       ],
-      numberOfRuns: 2,
+      numberOfRuns: 4, // assertions use the best run (lhci default), so more runs smooth out CI machine noise
     },
     assert: {
       assertions: {
