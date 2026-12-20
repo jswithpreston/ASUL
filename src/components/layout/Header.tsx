@@ -11,6 +11,17 @@ const q = (key: string, value: string) => `/programmes?${key}=${encodeURICompone
 
 export async function Header() {
   const [site, faculties, campuses] = await Promise.all([getSite(), getFaculties(), getCampuses()])
+  const aboutPanel = (
+    <div className={styles.col}>
+      <Link href="/about">About ASUL</Link>
+      <Link href="/about">Mission, vision and values</Link>
+      <Link href="/governance">Leadership and governance</Link>
+      <Link href="/student-services">Student services</Link>
+      <Link href="/gallery">Gallery</Link>
+      <Link href="/downloads">Downloads</Link>
+    </div>
+  )
+
   const programmesPanel = (
     <>
       <div className={styles.col}>
@@ -85,6 +96,7 @@ export async function Header() {
           </span>
         </Link>
         <NavMenu
+          aboutPanel={aboutPanel}
           programmesPanel={programmesPanel}
           facultiesPanel={facultiesPanel}
           applyHref={site.applyUrl.value}
