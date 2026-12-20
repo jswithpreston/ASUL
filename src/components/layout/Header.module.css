@@ -17,6 +17,8 @@
 /* display:none while closed also stops the faculty thumbnails from loading until the menu opens */
 .open .panel{display:grid;animation:panelIn .2s ease-out}
 @keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ddSmall{position:relative}
+.panelAbout{left:0;right:auto;min-width:290px;grid-template-columns:minmax(0,1fr);padding:16px 18px;border-radius:0 0 10px 10px}
 .panelFaculties{grid-template-columns:repeat(2,minmax(0,1fr)) 260px}
 .panel h4{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
 .col{display:grid;align-content:start;gap:2px}

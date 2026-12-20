@@ -5,9 +5,10 @@ import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import styles from './Header.module.css'
 
-type MenuId = 'programmes' | 'faculties'
+type MenuId = 'about' | 'programmes' | 'faculties'
 
 type Props = {
+  aboutPanel: ReactNode
   programmesPanel: ReactNode
   facultiesPanel: ReactNode
   applyHref: string
@@ -19,11 +20,11 @@ const Chevron = () => (
   </svg>
 )
 
-export function NavMenu({ programmesPanel, facultiesPanel, applyHref }: Props) {
+export function NavMenu({ aboutPanel, programmesPanel, facultiesPanel, applyHref }: Props) {
   const pathname = usePathname()
   const [open, setOpen] = useState<MenuId | null>(null)
   const [mobileOpen, setMobileOpen] = useState(false)
-  const triggers = useRef<Record<MenuId, HTMLButtonElement | null>>({ programmes: null, faculties: null })
+  const triggers = useRef<Record<MenuId, HTMLButtonElement | null>>({ about: null, programmes: null, faculties: null })
   const navRef = useRef<HTMLElement>(null)
   const hoverTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
 
@@ -74,7 +75,7 @@ export function NavMenu({ programmesPanel, facultiesPanel, applyHref }: Props) {
 
   const dropdown = (id: MenuId, label: string, href: string, panel: ReactNode) => (
     <div
-      className={`${styles.dd} ${open === id ? styles.open : ''}`}
+      className={`${styles.dd} ${id === 'about' ? styles.ddSmall : ''} ${open === id ? styles.open : ''}`}
       onMouseEnter={() => enter(id)}
       onMouseLeave={() => leave(id)}
     >
@@ -93,7 +94,7 @@ export function NavMenu({ programmesPanel, facultiesPanel, applyHref }: Props) {
       {/* Panels stay in the HTML (crawlable); CSS visibility removes closed ones from tab order. */}
       <div
         id={`panel-${id}`}
-        className={`${styles.panel} ${id === 'faculties' ? styles.panelFaculties : ''}`}
+        className={`${styles.panel} ${id === 'faculties' ? styles.panelFaculties : ''} ${id === 'about' ? styles.panelAbout : ''}`}
       >
         {panel}
       </div>
@@ -109,7 +110,7 @@ export function NavMenu({ programmesPanel, facultiesPanel, applyHref }: Props) {
         aria-label="Main"
       >
         {link('/', 'Home')}
-        {link('/about', 'About')}
+        {dropdown('about', 'About', '/about', aboutPanel)}
         {dropdown('programmes', 'Programmes', '/programmes', programmesPanel)}
         {dropdown('faculties', 'Faculties', '/faculties', facultiesPanel)}
         {link('/admissions', 'Admissions')}
