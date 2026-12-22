@@ -28,6 +28,11 @@ export function NavMenu({ aboutPanel, programmesPanel, facultiesPanel, applyHref
   const navRef = useRef<HTMLElement>(null)
   const hoverTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
 
+  // Marks the nav as hydrated so the CSS-only hover fallback steps aside.
+  useEffect(() => {
+    navRef.current?.setAttribute('data-js', '')
+  }, [])
+
   // Route change closes everything (state reset during render, not in an effect).
   const [lastPath, setLastPath] = useState(pathname)
   if (lastPath !== pathname) {

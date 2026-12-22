@@ -17,6 +17,8 @@
 .panel{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:0 0 10px 10px;box-shadow:0 24px 48px rgba(47,23,74,.16);padding:26px;gap:26px;grid-template-columns:repeat(3,minmax(0,1fr)) 260px;display:none;z-index:35}
 /* display:none while closed also stops the faculty thumbnails from loading until the menu opens */
 .open .panel{display:grid;animation:panelIn .2s ease-out}
+/* Before React hydrates (data-js not set yet) hover and keyboard focus still open the panels; JS takes over afterwards so Escape and outside-click stay in charge. */
+@media(min-width:1021px){.nav:not([data-js]) .dd:hover .panel,.nav:not([data-js]) .dd:focus-within .panel{display:grid}}
 @keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .panelAbout{grid-template-columns:repeat(2,minmax(0,1fr)) 260px}
 .leaders{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px}

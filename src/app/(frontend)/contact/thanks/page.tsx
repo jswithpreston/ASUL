@@ -7,6 +7,7 @@ export const metadata: Metadata = { title: 'Thank you', robots: { index: false }
 export default function Thanks() {
   return (
     <PageHero
+      plain
       eyebrow="Message sent"
       title="Thank you, we have your enquiry"
       lead="Admissions will reply by email or phone. If it is urgent, chat with us on WhatsApp."
