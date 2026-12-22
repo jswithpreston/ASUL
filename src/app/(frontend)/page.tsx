@@ -10,7 +10,12 @@ import { universityLd } from '@/lib/seo'
 import { whatsappHref } from '@/lib/site'
 import styles from './home.module.css'
 
-const HERO = 'graduation-graduates-under-tents-6913'
+const HERO_SLIDES = [
+  'graduation-graduates-under-tents-6913',
+  'graduation-cultural-dancers-6872',
+  'campus-pathway-gardens-6925',
+  'graduation-celebration-red-carpet-6885b',
+]
 const WELCOME_A = 'events-classroom-session-8760'
 const WELCOME_B = 'events-classroom-presentation-8762'
 const CAMPUS_PHOTOS = ['campus-building-entrance-6927', 'campus-pathway-gardens-6925', 'campus-pathway-6924']
@@ -99,7 +104,14 @@ export default async function HomePage() {
           <div className={styles.art}>
             <div className={styles.artGreen} aria-hidden="true" />
             <div className={styles.artPhoto}>
-              <Picture manifest={media} image={HERO} slot="hero" priority />
+              {/* CSS-only crossfade: no JS. Only the first slide is eager (LCP); the rest lazy-load. */}
+              <div className={styles.slides}>
+                {HERO_SLIDES.map((id, i) => (
+                  <div key={id} className={styles.slide} aria-hidden={i === 0 ? undefined : true}>
+                    <Picture manifest={media} image={id} slot="hero" priority={i === 0} />
+                  </div>
+                ))}
+              </div>
             </div>
             <div className={styles.badge}>
               <b>Admissions open</b>
