@@ -11,7 +11,7 @@ export default async function GalleryPage() {
   const [items, page] = await Promise.all([getGallery(), getPage('gallery')])
   return (
     <>
-      <PageHero crumbs={[{ href: '/', label: 'Home' }, { label: 'Gallery' }]} title="Gallery" lead={page?.intro ?? 'Photos from campus and ceremonies.'} />
+      <PageHero plain crumbs={[{ href: '/', label: 'Home' }, { label: 'Gallery' }]} title="Gallery" lead={page?.intro ?? 'Photos from campus and ceremonies.'} />
       <div className="w sec">
         <ul className={styles.grid}>
           {items.filter((g) => media.assets[g.image]).map((g) => (
