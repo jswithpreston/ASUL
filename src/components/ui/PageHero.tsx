@@ -5,7 +5,7 @@ import { media } from '@/lib/media'
 import { pageImageFor } from '@/lib/page-images'
 import styles from './PageHero.module.css'
 
-const BANNER = { sizes: '100vw', priority: true, fit: 'cover' } as const
+const BANNER = { sizes: '(max-width: 860px) 55vw, 1200px', priority: true, fit: 'cover' } as const
 
 const WORDS = ['learn', 'serve', 'lead', 'belong']
 

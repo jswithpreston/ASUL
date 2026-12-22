@@ -19,17 +19,21 @@
 .art{position:relative;padding:0 40px 48px 0}
 .artGreen{position:absolute;top:54px;left:90px;right:0;bottom:0;background:var(--green);border-radius:6px}
 .artPhoto{position:relative;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(23,20,30,.18);background:#fff}
-/* hero crossfade: 4 photos, 5 s each, opacity only; reduced motion shows the first photo only */
+/* hero crossfade: 4 photos, 5 s each, opacity only; reduced motion shows the first photo only.
+   Photos 2-4 start hidden with content-visibility so their lazy images do not download until
+   shortly before their turn (keeps the first photo, the LCP, from competing for bandwidth). */
 .slides{display:grid}
 .slide{grid-area:1/1;opacity:0}
 .slide:first-child{opacity:1}
+.slide:not(:first-child){content-visibility:hidden}
 @media(prefers-reduced-motion:no-preference){
   .slide{animation:heroFade 20s linear infinite backwards}
   .slide:nth-child(1){animation-delay:-1.2s}
-  .slide:nth-child(2){animation-delay:3.8s}
-  .slide:nth-child(3){animation-delay:8.8s}
-  .slide:nth-child(4){animation-delay:13.8s}
+  .slide:nth-child(2){animation:heroFade 20s linear infinite backwards,heroLoad .01s forwards;animation-delay:3.8s,3s}
+  .slide:nth-child(3){animation:heroFade 20s linear infinite backwards,heroLoad .01s forwards;animation-delay:8.8s,6.8s}
+  .slide:nth-child(4){animation:heroFade 20s linear infinite backwards,heroLoad .01s forwards;animation-delay:13.8s,11.8s}
 }
+@keyframes heroLoad{to{content-visibility:visible}}
 @keyframes heroFade{0%{opacity:0}5%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
 
 .badge{position:absolute;left:-18px;bottom:72px;background:var(--orange);color:var(--purple-dark);padding:14px 18px;border-radius:4px;display:grid;gap:2px;font-size:14px;box-shadow:0 10px 24px rgba(23,20,30,.2);max-width:300px}
