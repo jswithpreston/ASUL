@@ -162,5 +162,24 @@ const gallery: Array<[string, string]> = [
 const existing = await payload.count({ collection: 'gallery' })
 if (existing.totalDocs === 0) for (const [image, caption] of gallery) await payload.create({ collection: 'gallery', data: { image, caption } })
 
+// ── Downloads: one clearly labelled SAMPLE form so the feature can be shown (ASUL's official form replaces it)
+const sampleDownloads = [
+  { title: 'Application form (sample)', category: 'Admissions', file: 'ASUL-application-form-SAMPLE.pdf' },
+  { title: 'Fee schedule (sample)', category: 'Fees', file: 'ASUL-fee-schedule-SAMPLE.pdf' },
+  { title: 'Master of Education brochure (sample)', category: 'Other', file: 'ASUL-programme-brochure-SAMPLE.pdf' },
+] as const
+for (const d of sampleDownloads) {
+  const have = await payload.count({ collection: 'downloads', where: { filename: { equals: d.file } } })
+  if (have.totalDocs === 0) {
+    await payload.create({ collection: 'downloads', data: { title: d.title, category: d.category, isSample: true }, filePath: `public/samples/${d.file}` })
+  }
+}
+// Show the programme-brochure feature on one programme.
+const brochure = await payload.find({ collection: 'downloads', where: { filename: { equals: 'ASUL-programme-brochure-SAMPLE.pdf' } }, limit: 1, depth: 0 })
+const med = await payload.find({ collection: 'programmes', where: { slug: { equals: 'master-of-education' } }, limit: 1, depth: 0 })
+if (brochure.docs[0] && med.docs[0] && !med.docs[0].brochure) {
+  await payload.update({ collection: 'programmes', id: med.docs[0].id, data: { brochure: brochure.docs[0].id } })
+}
+
 payload.logger.info('Seed complete (all content is sample/unverified).')
 process.exit(0)

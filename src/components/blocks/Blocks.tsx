@@ -12,7 +12,8 @@ export const fileSize = (bytes?: number | null) => {
   if (!bytes) return ''
   return bytes > 1_000_000 ? `${(bytes / 1_000_000).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1000))} KB`
 }
-export const downloadHref = (d: Pick<Download, 'filename'>) => `/api/downloads/file/${encodeURIComponent(d.filename ?? '')}`
+/** Every download link goes through /files/<name>, which counts the download and then serves the file. */
+export const downloadHref = (d: Pick<Download, 'filename'>) => `/files/${encodeURIComponent(d.filename ?? '')}`
 
 /** Renders the flexible-page blocks. `numbered` turns card groups into numbered steps (Admissions). */
 export function Blocks({ blocks, numbered = false }: { blocks?: Block[] | null; numbered?: boolean }) {

@@ -4,7 +4,7 @@ import { INDEXABLE, SITE_URL } from '@/lib/seo'
 export default function robots(): MetadataRoute.Robots {
   if (!INDEXABLE) return { rules: { userAgent: '*', disallow: '/' } }
   return {
-    rules: { userAgent: '*', allow: '/', disallow: ['/admin', '/api', '/contact/thanks', '/contact/problem'] },
+    rules: { userAgent: '*', allow: '/', disallow: ['/admin', '/api', '/files', '/contact/thanks', '/contact/problem'] },
     sitemap: `${SITE_URL}/sitemap.xml`,
   }
 }

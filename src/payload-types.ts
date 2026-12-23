@@ -369,6 +369,11 @@ export interface Download {
   title: string;
   category?: ('Admissions' | 'Fees' | 'Policies' | 'Forms' | 'Other') | null;
   /**
+   * Times visitors downloaded this file (bots and repeat HEAD requests are not counted).
+   */
+  downloadCount?: number | null;
+  lastDownloadedAt?: string | null;
+  /**
    * Blocks a production build while ticked.
    */
   isSample?: boolean | null;
@@ -1116,6 +1121,8 @@ export interface PagesSelect<T extends boolean = true> {
 export interface DownloadsSelect<T extends boolean = true> {
   title?: T;
   category?: T;
+  downloadCount?: T;
+  lastDownloadedAt?: T;
   isSample?: T;
   updatedAt?: T;
   createdAt?: T;

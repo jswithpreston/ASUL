@@ -13,8 +13,9 @@ function bust(tags: string[]) {
 
 export const revalidateCollection =
   (...tags: string[]): CollectionAfterChangeHook =>
-  ({ doc }) => {
-    bust(tags)
+  ({ doc, context }) => {
+    // Download counters change on every download; they must not flush the page cache.
+    if (!context?.skipRevalidate) bust(tags)
     return doc
   }
 

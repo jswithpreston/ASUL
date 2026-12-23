@@ -1153,7 +1153,25 @@
     }
    },
    "outcomes": [],
-   "brochure": null,
+   "brochure": {
+    "id": 3,
+    "title": "Master of Education brochure (sample)",
+    "category": "Other",
+    "downloadCount": 0,
+    "lastDownloadedAt": null,
+    "isSample": true,
+    "updatedAt": "2026-12-23T00:00:00.000Z",
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "url": "/samples/ASUL-programme-brochure-SAMPLE.pdf",
+    "thumbnailURL": null,
+    "filename": "ASUL-programme-brochure-SAMPLE.pdf",
+    "mimeType": "application/pdf",
+    "filesize": 32018,
+    "width": null,
+    "height": null,
+    "focalX": null,
+    "focalY": null
+   },
    "applyUrl": null,
    "isSample": true,
    "updatedAt": "2026-12-19T08:04:36.737Z",
@@ -3955,5 +3973,63 @@
    "createdAt": "2026-12-18T15:54:04.989Z"
   }
  ],
- "downloads": []
+ "downloads": [
+  {
+   "id": 1,
+   "title": "Application form (sample)",
+   "category": "Admissions",
+   "downloadCount": 0,
+   "lastDownloadedAt": null,
+   "isSample": true,
+   "updatedAt": "2026-12-23T00:00:00.000Z",
+   "createdAt": "2026-12-23T00:00:00.000Z",
+   "url": "/samples/ASUL-application-form-SAMPLE.pdf",
+   "thumbnailURL": null,
+   "filename": "ASUL-application-form-SAMPLE.pdf",
+   "mimeType": "application/pdf",
+   "filesize": 32264,
+   "width": null,
+   "height": null,
+   "focalX": null,
+   "focalY": null
+  },
+  {
+   "id": 2,
+   "title": "Fee schedule (sample)",
+   "category": "Fees",
+   "downloadCount": 0,
+   "lastDownloadedAt": null,
+   "isSample": true,
+   "updatedAt": "2026-12-23T00:00:00.000Z",
+   "createdAt": "2026-12-23T00:00:00.000Z",
+   "url": "/samples/ASUL-fee-schedule-SAMPLE.pdf",
+   "thumbnailURL": null,
+   "filename": "ASUL-fee-schedule-SAMPLE.pdf",
+   "mimeType": "application/pdf",
+   "filesize": 30247,
+   "width": null,
+   "height": null,
+   "focalX": null,
+   "focalY": null
+  },
+  {
+   "id": 3,
+   "title": "Master of Education brochure (sample)",
+   "category": "Other",
+   "downloadCount": 0,
+   "lastDownloadedAt": null,
+   "isSample": true,
+   "updatedAt": "2026-12-23T00:00:00.000Z",
+   "createdAt": "2026-12-23T00:00:00.000Z",
+   "url": "/samples/ASUL-programme-brochure-SAMPLE.pdf",
+   "thumbnailURL": null,
+   "filename": "ASUL-programme-brochure-SAMPLE.pdf",
+   "mimeType": "application/pdf",
+   "filesize": 32018,
+   "width": null,
+   "height": null,
+   "focalX": null,
+   "focalY": null
+  }
+ ]
 }
