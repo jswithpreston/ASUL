@@ -17,6 +17,7 @@
     "test": "pnpm run test:int",
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts",
     "test:e2e": "cross-env NODE_OPTIONS=\"--no-deprecation --import=tsx/esm\" playwright test --config=playwright.config.ts",
+    "media:build": "image-engine build media-originals --out public/media --manifest src/media.json",
     "media:check": "image-engine check --manifest src/media.json",
     "lhci": "lhci autorun",
     "budget": "node scripts/measure-budget.mjs",

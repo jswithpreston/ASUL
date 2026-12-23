@@ -32,7 +32,7 @@ proposal (UGX 2,000,000): anything outside Phase 1 is a change request, flag it 
 - Motion: opacity/transform only, 150-300 ms, off under `prefers-reduced-motion`.
 - No Tailwind, CSS-in-JS, UI kit, animation lib, carousel/slider, chat widget, push script.
 - Images: image-engine only (`<Picture manifest image slot>`); `images.unoptimized`; never originals in git.
-  All 82 photos are `placeholder` until ASUL approves publication.
+  All 82 photos are marked `approved` in `src/media.json` (ASUL approved publication, confirmed by Preston 2026-12-23). Originals go in the gitignored `media-originals/`, then `pnpm media:build` generates the variants.
 - Client components only for menus, finder filter, form, WhatsApp bubble.
 - Unverified facts (phones, fees, dates, names) carry `verified:false`; production builds must fail on
   unverified values or placeholder images (`pnpm guard`).
