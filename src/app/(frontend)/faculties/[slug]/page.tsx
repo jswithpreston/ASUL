@@ -5,6 +5,7 @@ import { Fact } from '@/components/ui/Fact'
 import { PageHero } from '@/components/ui/PageHero'
 import { getFaculties, getFacultyPage } from '@/lib/content'
 import { LEVELS } from '@/lib/levels'
+import { describe } from '@/lib/seo'
 import styles from '../faculties.module.css'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -16,7 +17,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = await getFacultyPage((await params).slug)
   if (!data) return {}
-  return { title: `Faculty of ${data.faculty.name}`, description: data.faculty.summary ?? undefined, alternates: { canonical: `/faculties/${data.faculty.slug}` } }
+  return { title: `Faculty of ${data.faculty.name}`, description: describe(data.faculty.summary, 'Programmes, entry requirements and how to apply at All Saints University Lango.'), alternates: { canonical: `/faculties/${data.faculty.slug}` } }
 }
 
 export default async function FacultyPage({ params }: Props) {

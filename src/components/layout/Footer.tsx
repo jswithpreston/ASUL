@@ -26,7 +26,7 @@ export async function Footer() {
             </address>
           </div>
           <div>
-            <h4>The university</h4>
+            <h2>The university</h2>
             <ul>
               <li><Link href="/about">About ASUL</Link></li>
               <li><Link href="/governance">Governance</Link></li>
@@ -35,7 +35,7 @@ export async function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Study and apply</h4>
+            <h2>Study and apply</h2>
             <ul>
               <li><Link href="/programmes">Programmes</Link></li>
               <li><Link href="/admissions">Entry requirements</Link></li>
@@ -44,7 +44,7 @@ export async function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Campuses</h4>
+            <h2>Campuses</h2>
             <ul>
               {campuses.map((c) => (
                 <li key={c.slug}>

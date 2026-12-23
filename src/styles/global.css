@@ -17,7 +17,7 @@ img{display:block;max-width:100%;height:auto}
 .skip:focus{top:12px}
 
 .w{max-width:var(--max-width);margin:0 auto;padding:0 var(--gutter)}
-.sec{padding:clamp(56px,8vw,96px) 0}
+.sec{padding-block:clamp(56px,8vw,96px)}
 .muted{color:var(--muted)}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--green)}
 .eyebrow::before{content:"";width:36px;height:3px;background:var(--orange);flex:none}

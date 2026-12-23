@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
 import type { ReactNode } from 'react'
+import { JsonLd } from '@/components/ui/JsonLd'
 import { media } from '@/lib/media'
 import { pageImageFor } from '@/lib/page-images'
+import { breadcrumbLd } from '@/lib/seo'
 import styles from './PageHero.module.css'
 
 const BANNER = { sizes: '(max-width: 860px) 55vw, 1200px', priority: true, fit: 'cover' } as const
@@ -33,6 +35,7 @@ export function PageHero({ title, eyebrow, lead, crumbs, image, plain, words = W
   const hasImage = Boolean(src && media.assets[src])
   return (
     <section className={`${styles.hero} ${hasImage ? styles.withImage : ''}`}>
+      {crumbs && crumbs.length > 1 && <JsonLd data={breadcrumbLd(crumbs)} />}
       {hasImage && (
         <div className={styles.bg} aria-hidden="true">
           <Picture manifest={media} image={src!} slot={BANNER} alt="" priority />

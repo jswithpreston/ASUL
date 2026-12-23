@@ -17,7 +17,7 @@ export default async function GalleryPage() {
           {items.filter((g) => media.assets[g.image]).map((g) => (
             <li key={g.id}>
               <a href={fullUrl(g.image)} target="_blank" rel="noopener noreferrer" aria-label={`${g.caption} (opens the full photo)`}>
-                <Picture manifest={media} image={g.image} slot="galleryThumb" alt={g.alt || undefined} />
+                <Picture manifest={media} image={g.image} slot="galleryThumb" alt={g.alt && g.alt !== g.caption ? g.alt : ''} />
                 <span className={styles.cap}>{g.caption}</span>
               </a>
             </li>

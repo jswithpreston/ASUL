@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { Blocks, downloadHref, fileSize } from '@/components/blocks/Blocks'
 import { PageHero } from '@/components/ui/PageHero'
 import { getDownloads, getPage, getPageSlugs } from '@/lib/content'
+import { describe } from '@/lib/seo'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -16,7 +17,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getPage((await params).slug)
   if (!page) return {}
-  return { title: page.title, description: page.metaDescription ?? page.intro ?? undefined, alternates: { canonical: `/${page.slug}` } }
+  return { title: page.title, description: describe(page.metaDescription ?? page.intro, 'All Saints University Lango, Lira, Uganda.'), alternates: { canonical: `/${page.slug}` } }
 }
 
 export default async function FlexiblePage({ params }: Props) {

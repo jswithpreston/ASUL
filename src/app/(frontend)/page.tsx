@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
 import { CountUp } from '@/components/ui/CountUp'
@@ -9,6 +10,8 @@ import { media } from '@/lib/media'
 import { universityLd } from '@/lib/seo'
 import { whatsappHref } from '@/lib/site'
 import styles from './home.module.css'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 const HERO_SLIDES = [
   'graduation-graduates-under-tents-6913',
