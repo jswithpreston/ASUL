@@ -32,6 +32,7 @@ export async function Header() {
       </div>
       <div className={styles.col}>
         <h4>Life at ASUL</h4>
+        <Link href="/about#campus">Our campus <small>Life at Boroboro</small></Link>
         <Link href="/student-services">Student services <small>Support</small></Link>
         <Link href="/gallery">Gallery <small>Photos</small></Link>
         <Link href="/downloads">Downloads <small>Forms and guides</small></Link>
