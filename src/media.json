@@ -11,6 +11,474 @@
     1920
   ],
   "assets": {
+    "boroboro-blocks-before-rain": {
+      "id": "boroboro-blocks-before-rain",
+      "hash": "525db78e8381",
+      "source": {
+        "name": "boroboro-blocks-before-rain.jpg",
+        "bytes": 227113,
+        "format": "jpeg"
+      },
+      "width": 1024,
+      "height": 460,
+      "aspectRatio": 2.2261,
+      "hasAlpha": false,
+      "dominant": "#a8b8c8",
+      "detectedFocal": {
+        "x": 0.246,
+        "y": 0.781
+      },
+      "master": {
+        "format": "jpeg",
+        "width": 1024,
+        "height": 460,
+        "bytes": 126558,
+        "key": "boroboro-blocks-before-rain-525db78e8381-master.jpg",
+        "url": "/media/boroboro-blocks-before-rain-525db78e8381-master.jpg"
+      },
+      "variants": [
+        {
+          "format": "avif",
+          "width": 360,
+          "height": 162,
+          "bytes": 7602,
+          "key": "boroboro-blocks-before-rain-525db78e8381-360.avif",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-360.avif"
+        },
+        {
+          "format": "webp",
+          "width": 360,
+          "height": 162,
+          "bytes": 12766,
+          "key": "boroboro-blocks-before-rain-525db78e8381-360.webp",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-360.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 360,
+          "height": 162,
+          "bytes": 12801,
+          "key": "boroboro-blocks-before-rain-525db78e8381-360.jpg",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-360.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 480,
+          "height": 216,
+          "bytes": 12064,
+          "key": "boroboro-blocks-before-rain-525db78e8381-480.avif",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-480.avif"
+        },
+        {
+          "format": "webp",
+          "width": 480,
+          "height": 216,
+          "bytes": 20596,
+          "key": "boroboro-blocks-before-rain-525db78e8381-480.webp",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-480.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 480,
+          "height": 216,
+          "bytes": 20600,
+          "key": "boroboro-blocks-before-rain-525db78e8381-480.jpg",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-480.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 640,
+          "height": 288,
+          "bytes": 20103,
+          "key": "boroboro-blocks-before-rain-525db78e8381-640.avif",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-640.avif"
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "height": 288,
+          "bytes": 33342,
+          "key": "boroboro-blocks-before-rain-525db78e8381-640.webp",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-640.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 640,
+          "height": 288,
+          "bytes": 34189,
+          "key": "boroboro-blocks-before-rain-525db78e8381-640.jpg",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-640.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 828,
+          "height": 372,
+          "bytes": 31681,
+          "key": "boroboro-blocks-before-rain-525db78e8381-828.avif",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-828.avif"
+        },
+        {
+          "format": "webp",
+          "width": 828,
+          "height": 372,
+          "bytes": 52440,
+          "key": "boroboro-blocks-before-rain-525db78e8381-828.webp",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-828.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 828,
+          "height": 372,
+          "bytes": 54915,
+          "key": "boroboro-blocks-before-rain-525db78e8381-828.jpg",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-828.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 1024,
+          "height": 460,
+          "bytes": 47969,
+          "key": "boroboro-blocks-before-rain-525db78e8381-1024.avif",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-1024.avif"
+        },
+        {
+          "format": "webp",
+          "width": 1024,
+          "height": 460,
+          "bytes": 79044,
+          "key": "boroboro-blocks-before-rain-525db78e8381-1024.webp",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-1024.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 1024,
+          "height": 460,
+          "bytes": 81057,
+          "key": "boroboro-blocks-before-rain-525db78e8381-1024.jpg",
+          "url": "/media/boroboro-blocks-before-rain-525db78e8381-1024.jpg"
+        }
+      ],
+      "processedAt": "2026-12-29T02:22:52.995Z",
+      "status": "approved",
+      "alt": "Pink classroom blocks with red roofs among trees and hedges, under dark storm clouds",
+      "credit": "John Otim, The Dream Campus of Boroboro",
+      "tags": [
+        "campus",
+        "boroboro"
+      ]
+    },
+    "boroboro-playfield-football": {
+      "id": "boroboro-playfield-football",
+      "hash": "e4d4dcbcd91b",
+      "source": {
+        "name": "boroboro-playfield-football.jpg",
+        "bytes": 175389,
+        "format": "jpeg"
+      },
+      "width": 1024,
+      "height": 410,
+      "aspectRatio": 2.4976,
+      "hasAlpha": false,
+      "dominant": "#e8e8f8",
+      "detectedFocal": {
+        "x": 0.563,
+        "y": 0.469
+      },
+      "master": {
+        "format": "jpeg",
+        "width": 1024,
+        "height": 410,
+        "bytes": 95428,
+        "key": "boroboro-playfield-football-e4d4dcbcd91b-master.jpg",
+        "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-master.jpg"
+      },
+      "variants": [
+        {
+          "format": "avif",
+          "width": 360,
+          "height": 144,
+          "bytes": 6057,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-360.avif",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-360.avif"
+        },
+        {
+          "format": "webp",
+          "width": 360,
+          "height": 144,
+          "bytes": 9588,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-360.webp",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-360.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 360,
+          "height": 144,
+          "bytes": 9991,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-360.jpg",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-360.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 480,
+          "height": 192,
+          "bytes": 9920,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-480.avif",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-480.avif"
+        },
+        {
+          "format": "webp",
+          "width": 480,
+          "height": 192,
+          "bytes": 15044,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-480.webp",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-480.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 480,
+          "height": 192,
+          "bytes": 16197,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-480.jpg",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-480.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 640,
+          "height": 256,
+          "bytes": 15794,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-640.avif",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-640.avif"
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "height": 256,
+          "bytes": 24246,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-640.webp",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-640.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 640,
+          "height": 256,
+          "bytes": 26469,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-640.jpg",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-640.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 828,
+          "height": 332,
+          "bytes": 24619,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-828.avif",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-828.avif"
+        },
+        {
+          "format": "webp",
+          "width": 828,
+          "height": 332,
+          "bytes": 36396,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-828.webp",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-828.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 828,
+          "height": 332,
+          "bytes": 41493,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-828.jpg",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-828.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 1024,
+          "height": 410,
+          "bytes": 35777,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-1024.avif",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-1024.avif"
+        },
+        {
+          "format": "webp",
+          "width": 1024,
+          "height": 410,
+          "bytes": 52286,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-1024.webp",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-1024.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 1024,
+          "height": 410,
+          "bytes": 59652,
+          "key": "boroboro-playfield-football-e4d4dcbcd91b-1024.jpg",
+          "url": "/media/boroboro-playfield-football-e4d4dcbcd91b-1024.jpg"
+        }
+      ],
+      "processedAt": "2026-12-29T02:22:55.346Z",
+      "status": "approved",
+      "alt": "Young men in red football kit on the playfield, with campus buildings behind the trees",
+      "credit": "John Otim, The Dream Campus of Boroboro",
+      "tags": [
+        "campus",
+        "boroboro"
+      ]
+    },
+    "boroboro-primary-pupils": {
+      "id": "boroboro-primary-pupils",
+      "hash": "7356c1dfd064",
+      "source": {
+        "name": "boroboro-primary-pupils.jpg",
+        "bytes": 201233,
+        "format": "jpeg"
+      },
+      "width": 1024,
+      "height": 460,
+      "aspectRatio": 2.2261,
+      "hasAlpha": false,
+      "dominant": "#e8d8d8",
+      "detectedFocal": {
+        "x": 0.807,
+        "y": 0.344
+      },
+      "master": {
+        "format": "jpeg",
+        "width": 1024,
+        "height": 460,
+        "bytes": 114189,
+        "key": "boroboro-primary-pupils-7356c1dfd064-master.jpg",
+        "url": "/media/boroboro-primary-pupils-7356c1dfd064-master.jpg"
+      },
+      "variants": [
+        {
+          "format": "avif",
+          "width": 360,
+          "height": 162,
+          "bytes": 8135,
+          "key": "boroboro-primary-pupils-7356c1dfd064-360.avif",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-360.avif"
+        },
+        {
+          "format": "webp",
+          "width": 360,
+          "height": 162,
+          "bytes": 13204,
+          "key": "boroboro-primary-pupils-7356c1dfd064-360.webp",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-360.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 360,
+          "height": 162,
+          "bytes": 13573,
+          "key": "boroboro-primary-pupils-7356c1dfd064-360.jpg",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-360.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 480,
+          "height": 216,
+          "bytes": 12586,
+          "key": "boroboro-primary-pupils-7356c1dfd064-480.avif",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-480.avif"
+        },
+        {
+          "format": "webp",
+          "width": 480,
+          "height": 216,
+          "bytes": 21070,
+          "key": "boroboro-primary-pupils-7356c1dfd064-480.webp",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-480.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 480,
+          "height": 216,
+          "bytes": 21561,
+          "key": "boroboro-primary-pupils-7356c1dfd064-480.jpg",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-480.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 640,
+          "height": 288,
+          "bytes": 19283,
+          "key": "boroboro-primary-pupils-7356c1dfd064-640.avif",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-640.avif"
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "height": 288,
+          "bytes": 32574,
+          "key": "boroboro-primary-pupils-7356c1dfd064-640.webp",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-640.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 640,
+          "height": 288,
+          "bytes": 34711,
+          "key": "boroboro-primary-pupils-7356c1dfd064-640.jpg",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-640.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 828,
+          "height": 372,
+          "bytes": 28860,
+          "key": "boroboro-primary-pupils-7356c1dfd064-828.avif",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-828.avif"
+        },
+        {
+          "format": "webp",
+          "width": 828,
+          "height": 372,
+          "bytes": 47986,
+          "key": "boroboro-primary-pupils-7356c1dfd064-828.webp",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-828.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 828,
+          "height": 372,
+          "bytes": 53041,
+          "key": "boroboro-primary-pupils-7356c1dfd064-828.jpg",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-828.jpg"
+        },
+        {
+          "format": "avif",
+          "width": 1024,
+          "height": 460,
+          "bytes": 40900,
+          "key": "boroboro-primary-pupils-7356c1dfd064-1024.avif",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-1024.avif"
+        },
+        {
+          "format": "webp",
+          "width": 1024,
+          "height": 460,
+          "bytes": 66088,
+          "key": "boroboro-primary-pupils-7356c1dfd064-1024.webp",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-1024.webp"
+        },
+        {
+          "format": "jpeg",
+          "width": 1024,
+          "height": 460,
+          "bytes": 74285,
+          "key": "boroboro-primary-pupils-7356c1dfd064-1024.jpg",
+          "url": "/media/boroboro-primary-pupils-7356c1dfd064-1024.jpg"
+        }
+      ],
+      "processedAt": "2026-12-29T02:22:58.155Z",
+      "status": "approved",
+      "alt": "Smiling pupils in blue patterned uniforms sitting outside a classroom",
+      "credit": "John Otim, The Dream Campus of Boroboro",
+      "tags": [
+        "campus",
+        "boroboro"
+      ]
+    },
     "campus-building-entrance-6927": {
       "id": "campus-building-entrance-6927",
       "hash": "a189dbd0807d",

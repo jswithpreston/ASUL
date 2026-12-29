@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Picture } from 'image-engine/react'
+import { CampusTeaser } from '@/components/campus/CampusTeaser'
 import { CountUp } from '@/components/ui/CountUp'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { getCampuses, getFaculties, getProgrammeIndex, getSite } from '@/lib/content'
@@ -252,6 +253,8 @@ export default async function HomePage() {
           })}
         </ul>
       </section>
+
+      <CampusTeaser />
 
       {/* Faculties */}
       <section className="w sec" style={{ paddingTop: 0 }}>

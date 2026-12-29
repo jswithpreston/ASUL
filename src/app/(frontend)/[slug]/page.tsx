@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Blocks, downloadHref, fileSize } from '@/components/blocks/Blocks'
+import { CampusStory } from '@/components/campus/CampusStory'
 import { PageHero } from '@/components/ui/PageHero'
 import { getDownloads, getPage, getPageSlugs } from '@/lib/content'
 import { describe } from '@/lib/seo'
@@ -29,6 +30,7 @@ export default async function FlexiblePage({ params }: Props) {
   return (
     <>
       <PageHero crumbs={[{ href: '/', label: 'Home' }, { label: page.title }]} title={page.title} lead={page.intro} image={page.heroImage} />
+      {slug === 'about' && <CampusStory />}
       <div className="w sec">
         <Blocks blocks={page.layout} />
         {page.template === 'downloads' && (
